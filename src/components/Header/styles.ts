@@ -1,20 +1,65 @@
 import styled from "styled-components";
-import { borderRadius, color } from "../../styles/theme";
+import { Link } from "react-router-dom";
+import { color } from "../../styles/theme";
 
-export const Header = styled.header`
-    position: sticky;
+export const Header = styled.header<{
+    $isSolid: boolean;
+    $hasHero: boolean;
+}>`
+    --header-bg: ${({ $isSolid }) => ($isSolid ? "#ffffff" : "transparent")};
+    --header-fg: ${({ $isSolid }) => ($isSolid ? color("primary") : "#ffffff")};
+    --header-border: ${({ $isSolid }) =>
+        $isSolid ? color("borderOutline") : "transparent"};
+    position: ${({ $hasHero }) => ($hasHero ? "fixed" : "sticky")};
     top: 0;
+    inset-inline: 0;
     z-index: 50;
-    background-color: ${color("surfaceContainerLowest")};
-    border-bottom: 1px solid ${color("borderOutline")};
-    padding: 0 1.25rem;
     height: 4rem;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+    color: var(--header-fg);
+    background-color: var(--header-bg);
+    border-bottom: 1px solid var(--header-border);
+
     transition:
-        background-color 0.2s ease,
-        border-color 0.2x ease;
+        background-color 0.25s ease,
+        color 0.25s ease,
+        border-color 0.25s ease;
+
+    /* gradient scrim  that crossfades with opacity */
+    &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        /*background: linear-gradient(
+            to bottom,
+            rgba(0, 0, 0, 0.5) 0%,
+            rgba(0, 0, 0, 0.2) 50%,
+            transparent 100%
+        );*/
+
+        opacity: ${({ $isSolid, $hasHero }) => ($hasHero && !$isSolid ? 1 : 0)};
+        transition: opacity 0.25s ease;
+        pointer-events: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        transition: none;
+
+        &::before {
+            transition: none;
+        }
+    }
+`;
+
+export const HeaderInner = styled.div`
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 0 1.125rem;
+    max-width: 64rem;
+    /* margin: 0 auto; */
 `;
 
 export const HeaderBrandGroup = styled.div`
@@ -22,11 +67,12 @@ export const HeaderBrandGroup = styled.div`
     align-items: center;
 `;
 
-export const BrandLink = styled.a`
+export const BrandLink = styled(Link)`
     display: flex;
     align-items: center;
     gap: 0.625rem;
     color: inherit;
+    transition: opacity 0.2s ease;
 
     @media (hover: hover) {
         &:hover span.brand-icon-wrapper {
@@ -35,28 +81,16 @@ export const BrandLink = styled.a`
     }
 `;
 
-// material icons church icon
-export const IconWrapper = styled.span`
-    width: 2rem;
-    height: 2rem;
-    flex-shrink: 0;
-    border-radius: ${borderRadius("full")};
-    border: 1px solid ${color("primary")};
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: ${color("primary")};
-    transition: border-color 0.15s ease;
-`;
-
-export const ChurchIcon = styled.span`
-    font-size: 20px;
-`;
-
 // Church of the Nazarene Logo
 
 export const Logo = styled.svg`
     width: 2rem;
+    flex-shrink: 0;
+
+    path {
+        fill: currentColor;
+        transition: fill 0.25s ease;
+    }
 `;
 
 export const BrandText = styled.div`
@@ -71,15 +105,17 @@ export const TitleText = styled.span`
     letter-spacing: 0.2rem;
     text-transform: uppercase;
     font-weight: 700;
-    color: ${color("primary")};
+    color: inherit;
 `;
 
-export const SubtitleText = styled.span`
+export const SubtitleText = styled.span<{ $isSolid: boolean }>`
     font-size: 14px;
     text-transform: uppercase;
     letter-spacing: 0.05em;
-    color: ${color("outline")};
+    color: ${({ $isSolid }) =>
+        $isSolid ? color("outline") : "rgba(255, 255, 255, 0.8)"};
     margin-top: 1px;
+    transition: color 0.25s ease;
 `;
 
 export const HeaderActions = styled.div`
