@@ -81,8 +81,11 @@ export default Miscellaneous;
  *
  * 
     <Miscellaneous
+    dot="primary"
+    number={next()}
      icon="movie"
      title="Video"
-     text={t("video")}
+     subtext={t("video")}
+     items={items}
     />
 */

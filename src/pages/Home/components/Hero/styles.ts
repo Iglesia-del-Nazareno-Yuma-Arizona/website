@@ -11,14 +11,15 @@ export const HeroContainer = styled.section`
 
 export const HeroBanner = styled.div`
     position: relative;
+    width: 100%;
     overflow: hidden;
+    height: 100svh;
     min-height: 460px;
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
     padding: 2rem;
     color: ${color("surfaceContainerLowest")};
-    width: 100%;
 
     @media (width >= 768px) {
         min-height: 560px;

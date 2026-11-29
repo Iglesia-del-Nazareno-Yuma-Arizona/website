@@ -28,6 +28,10 @@ export const theme = {
         onTertiary: "#ffffff",
         tertiaryContainer: "#1f1b1a",
         onTertiaryContainer: "#8a8381",
+        triggerOutline: "#2d2d30",
+        triggerHover: "#2a2a2d",
+        optionsBg: "#ece8e7",
+        optionHover: "#dfdbda",
         error: "#ba1a1a",
         onError: "#ffffff",
         errorContainer: "#ffdad6",
@@ -59,6 +63,7 @@ export const theme = {
     },
 
     borderRadius: {
+        single: "1rem",
         card: "2rem",
         default: "1rem",
         lg: "2rem",

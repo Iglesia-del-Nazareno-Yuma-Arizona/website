@@ -6,6 +6,8 @@ import ProgramLanding from "./pages/ProgramLanding";
 import Program from "./pages/Program";
 import Home from "./pages/Home";
 import { useReveal } from "./hooks/useReveal";
+import FloatingMenu from "./components/Menu";
+import UnderConstruction from "./pages/Announcements";
 
 const Wrapper = ({ children }: PropsWithChildren) => {
     const location = useLocation();
@@ -28,9 +30,14 @@ function App() {
                     <Route path="/" element={<Home />} />
                     <Route path="/program" element={<ProgramLanding />} />
                     <Route path="/program/service" element={<Program />} />
+                    <Route
+                        path="/announcements"
+                        element={<UnderConstruction />}
+                    />
                 </Routes>
             </main>
             <Footer />
+            <FloatingMenu />
         </Wrapper>
     );
 }
