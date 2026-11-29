@@ -22,6 +22,8 @@ const Program = () => {
     const next = () => String(++count).padStart(2, "0");
 
     const verses = t("reading.verses", { returnObjects: true }) as Verse[];
+
+    const verses2 = t("reading2.verses", { returnObjects: true }) as Verse[];
     const paragraphs = t("reflection.paragraphs", {
         returnObjects: true,
     }) as Paragraph[];
@@ -103,21 +105,44 @@ const Program = () => {
                         note={t("greeting")}
                     />
 
+                    {/* Bible Reading */}
+                    <BibleReading
+                        number={next()}
+                        title={t("reading2.title")}
+                        reference={t("reading2.reference")}
+                        verses={verses2}
+                    />
+
                     {/* Testimonials */}
-                    <ProgramItem
+                    {/* <ProgramItem
                         number={next()}
                         category="Comunión / Testimonies"
                         title={t("testimony.title")}
                         text={t("testimony.subtitle")}
-                    />
+                        /> */}
 
                     {/* Pastoral Prayer */}
-                    <ProgramItem
+                    {/* <ProgramItem
                         dot="secondary"
                         number={next()}
                         badge={t("prayer.intercession")}
                         title={t("prayer.title")}
                         text={t("prayer.subtitle")}
+                        /> */}
+
+                    {/* Coro */}
+                    <Song
+                        number={next()}
+                        label={t("worship.title2")}
+                        titles={songs.second}
+                        note={t("greeting")}
+                    />
+
+                    <Miscellaneous
+                        number={next()}
+                        category="presentar / greeting"
+                        title="Invitados / Guests"
+                        subtext="Presentando a nuestros invitados / introducing our guests"
                     />
 
                     {/* Offerings & Tithes */}
@@ -128,13 +153,20 @@ const Program = () => {
                         verses={t("offering.verses")}
                         reflectionTitle={t("reflection.title")}
                         paragraphs={paragraphs}
+                        note={t("offering.parishioner")}
                     />
 
                     {/* Song */}
                     <Song
                         number={next()}
                         label={t("worship.title1")}
-                        titles={songs.second}
+                        titles={songs.third}
+                    />
+
+                    <Miscellaneous
+                        number={next()}
+                        category="especial / special"
+                        title={t("special")}
                     />
 
                     {/* Doxology and pastoral blessing */}
@@ -149,13 +181,21 @@ const Program = () => {
                     />
 
                     <Miscellaneous
-                        dot="primary"
                         number={next()}
                         category="actualizaciones / updates"
                         icon="campaign"
                         title={t("announcements.title")}
                         subtext={t("announcements.subtext")}
                         items={announcements}
+                    />
+
+                    <Miscellaneous
+                        dot="primary"
+                        number={next()}
+                        category="celebración / celebration"
+                        icon="celebration"
+                        title={t("gathering.title")}
+                        subtext={t("gathering.text")}
                     />
                 </S.TimelineContainer>
             </S.SectionWrapper>

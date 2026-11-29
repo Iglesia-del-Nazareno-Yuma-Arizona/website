@@ -16,59 +16,68 @@ export const es = {
 
     reading: {
         title: "Lectura Bíblica",
-        reference: "Salmo 103:1–13",
+        reference: "Salmo 118:1–9, Lamentaciones 3:22–23",
         verses: [
             {
                 n: 1,
-                text: "Bendice, alma mía, a Jehová, Y bendiga todo mi ser su santo nombre.",
+                text: "Alabad a Jehová, porque él es bueno; Porque para siempre es su misericordia.",
             },
             {
                 n: 2,
-                text: "Bendice, alma mía, a Jehová, Y no olvides ninguno de sus beneficios.",
+                text: "Diga ahora Israel, Que para siempre es su misericordia.",
             },
             {
                 n: 3,
-                text: "Él es quien perdona todas tus iniquidades, El que sana todas tus dolencias;",
+                text: "Diga ahora la casa de Aarón, Que para siempre es su misericordia.",
             },
             {
                 n: 4,
-                text: "El que rescata del hoyo tu vida, El que te corona de favores y misericordias;",
+                text: "Digan ahora los que temen a Jehová, Que para siempre es su misericordia.",
             },
             {
                 n: 5,
-                text: "El que sacia de bien tu boca De modo que te rejuvenezcas como el águila.",
+                text: "Desde la angustia invoqué a JAH, Y me respondió JAH, poniéndome en lugar espacioso.",
             },
             {
                 n: 6,
-                text: "Jehová es el que hace justicia Y derecho a todos los que padecen violencia.",
+                text: "Jehová está conmigo; no temeré Lo que me pueda hacer el hombre.",
             },
             {
                 n: 7,
-                text: "Sus caminos notificó a Moisés, Y a los hijos de Israel sus obras.",
+                text: "Jehová está conmigo entre los que me ayudan; Por tanto, yo veré mi deseo en los que me aborrecen.",
             },
             {
                 n: 8,
-                text: "Misericordioso y clemente es Jehová; Lento para la ira, y grande en misericordia.",
+                text: "Mejor es confiar en Jehová Que confiar en el hombre.",
             },
             {
                 n: 9,
-                text: "No contenderá para siempre, Ni para siempre guardará el enojo.",
+                text: "Mejor es confiar en Jehová Que confiar en príncipes.",
+            },
+
+            {
+                n: 22,
+                text: "Por la misericordia de Jehová no hemos sido consumidos, porque nunca decayeron sus misericordias.",
             },
             {
-                n: 10,
-                text: "No ha hecho con nosotros conforme a nuestras iniquidades, Ni nos ha pagado conforme a nuestros pecados.",
+                n: 23,
+                text: "Nuevas son cada mañana; grande es tu fidelidad.",
             },
+        ],
+    },
+
+    reading2: {
+        title: "Pasaje",
+        reference: "Salmo 117",
+        verses: [
             {
-                n: 11,
-                text: "Porque como la altura de los cielos sobre la tierra, Engrandeció su misericordia sobre los que le temen.",
+                n: 1,
+                text: "Alabad a Jehová, naciones todas; Pueblos todos, alabadle.",
             },
+
             {
-                n: 12,
-                text: "Cuanto está lejos el oriente del occidente, Hizo alejar de nosotros nuestras rebeliones.",
-            },
-            {
-                n: 13,
-                text: "Como el padre se compadece de los hijos, Se compadece Jehová de los que le temen.",
+                n: 2,
+                text: "Y la fidelidad de Jehová es para siempre. Aleluya.",
             },
         ],
     },
@@ -93,9 +102,9 @@ export const es = {
 
     offering: {
         title: "Presentación de Diezmos y ofrendas",
-        subtitle: "1 Crónicas 29:16–18",
-        verses: "16 Oh Jehová Dios nuestro, toda esta abundancia que hemos preparado para edificar casa a tu santo nombre, de tu mano es, y todo es tuyo. 17 Yo sé, Dios mío, que tú escudriñas los corazones, y que la rectitud te agrada; por eso yo con rectitud de mi corazón voluntariamente te he ofrecido todo esto, y ahora he visto con alegría que tu pueblo, reunido aquí ahora, ha dado para ti espontáneamente. 18 Jehová, Dios de Abraham, de Isaac y de Israel nuestros padres, conserva perpetuamente esta voluntad del corazón de tu pueblo, y encamina su corazón a ti.",
-        parishioner: "",
+        subtitle: "1 Corintios 16:2a",
+        verses: "El primer día de la semana, cada uno de ustedes aparte y guarde algún dinero conforme a sus ingresos.",
+        parishioner: "Canto Especial Pastor Roberto R.",
     },
 
     reflection: {
@@ -104,22 +113,25 @@ export const es = {
             {
                 id: 1,
                 paragraph:
-                    "Esta es una oración de David al ver todas las ofrendas que había traído el pueblo para la construcción del templo. David reconoció que todo lo que ofrecían lo habían recibido primero de Dios. Es Dios quien nos provee todo lo que tenemos, por eso no debería ser difícil darle nuestras ofrendas. De todas formas, todo lo que tenemos le pertenece a él.",
+                    "La ofrenda no es algo que hacemos a la ligera sin meditar ante Dios. Es un acto consciente de obediencia y un acto de alabanza y adoración a Dios. Ofrendamos según lo recibido y debemos reflexionar sobre las bendiciones recibidas de parte de Dios antes de ofrendar.",
             },
+
             {
                 id: 2,
                 paragraph:
-                    "Una vez más, vemos la importancia de dar de forma voluntaria y con alegría. A Dios le interesa la actitud nuestra al traer las ofrendas. Busquemos siempre dar con el corazón vuelto hacia Dios, hacia su grandeza y recordando todas las cosas maravillosas que él nos ha dado. ¡Alabemos a Dios con nuestras ofrendas!",
+                    "Cada uno debe traer su ofrenda a la reunión semanal según haya sido prosperado. Damos conforme a lo que Dios nos ha provisto y lo hacemos con gratitud por las bendiciones que hemos recibido de su mano. Llevemos nuestras ofrendas al templo y contribuyamos al crecimiento de la obra de Dios.",
             },
         ],
     },
+
+    special: "Canto Especial por el hermano Jaime Lizarraga",
 
     doxology: {
         tag: "mensaje & doxología",
         title: "Sermón",
         subtitle: "Roberto Rodríguez Albavera, Pastor",
-        titleText: "doxología de bendición • 1 Tesalonicenses 5:23–24",
-        text: "«23 Y el mismo Dios de paz os santifique por completo; y todo vuestro ser, espíritu, alma y cuerpo, sea guardado irreprensible para la venida de nuestro Señor Jesucristo. 24 Fiel es el que os llama, el cual también lo hará.»",
+        titleText: "doxología de bendición • Efesios 6:23–24",
+        text: "«23 Paz sea a los hermanos, y amor con fe, de Dios Padre y del Señor Jesucristo. 24 La gracia sea con todos los que aman a nuestro Señor Jesucristo con amor inalterable. Amén.»",
     },
 
     communion: {
@@ -132,15 +144,6 @@ export const es = {
         title: "Avisos",
         subtext: "actividades y reuniones próximas",
         list: [
-            {
-                id: 1,
-                icon: "celebration",
-                leadBold: "Próximo Domingo 29:",
-                leadText: "Servicio de acción de gracias.",
-                details:
-                    "Recuerde invitar a alguien ya que es con carácter Evangelístico. No olvide orar por esta actividad. Después del servicio nos quedaremos a comer. Cada familia traerá para comer y algo de refresco para tomar (Si alguien quiere traer postre, es muy bienvenido).",
-            },
-
             {
                 id: 2,
                 icon: "groups1",
@@ -159,6 +162,11 @@ export const es = {
                     "El sábado 12 de diciembre tendrán su primera reunión. Consulten con la pastora América para más información.",
             },
         ],
+    },
+
+    gathering: {
+        title: "Convivio",
+        text: "Todos invitatos, Todos bienvenidos",
     },
 };
 
@@ -180,59 +188,68 @@ export const en = {
 
     reading: {
         title: "Bible Reading",
-        reference: "Psalm 103:1–13",
+        reference: "Psalm 118:1–9, Lamentations 3:22–23",
         verses: [
             {
                 n: 1,
-                text: "Bless the Lord, O my soul, and all that is within me, bless his holy name!",
+                text: "Oh give thanks to the Lord, for he is good; for his steadfast love endures forever!",
             },
             {
                 n: 2,
-                text: "Bless the Lord, O my soul, and forget not all his benefits,",
+                text: "Let Israel say, “His steadfast love endures forever.”",
             },
             {
                 n: 3,
-                text: "who forgives all your iniquity, who heals all your diseases,",
+                text: "Let the house of Aaron say, “His steadfast love endures forever.”",
             },
             {
                 n: 4,
-                text: "who redeems your life from the pit, who crowns you with steadfast love and mercy,",
+                text: "Let those who fear the Lord say, “His steadfast love endures forever.”",
             },
             {
                 n: 5,
-                text: "who satisfies you with good so that your youth is renewed like the eagle's.",
+                text: "Out of my distress I called on the Lord; the Lord answered me and set me free.",
             },
             {
                 n: 6,
-                text: "The Lord works righteousness and justice for all who are oppressed.",
+                text: "The Lord is on my side; I will not fear. What can man do to me?",
             },
             {
                 n: 7,
-                text: "He made known his ways to Moses, his acts to the people of Israel.",
+                text: "The Lord is on my side as my helper; I shall look in triumph on those who hate me.",
             },
             {
                 n: 8,
-                text: "The Lord is merciful and gracious, slow to anger and abounding in steadfast love.",
+                text: "It is better to take refuge in the Lord than to trust in man.",
             },
             {
                 n: 9,
-                text: "He will not always chide, nor will he keep his anger forever.",
+                text: "It is better to take refuge in the Lord than to trust in princes.",
+            },
+
+            {
+                n: 22,
+                text: "The steadfast love of the Lord never ceases; his mercies never come to an end;",
             },
             {
-                n: 10,
-                text: "He does not deal with us according to our sins, nor repay us according to our iniquities.",
+                n: 23,
+                text: "they are new every morning; great is your faithfulness.",
             },
+        ],
+    },
+
+    reading2: {
+        title: "Passage",
+        reference: "Psalm 117",
+        verses: [
             {
-                n: 11,
-                text: "For as high as the heavens are above the earth, so great is his steadfast love toward those who fear him;",
+                n: 1,
+                text: "Praise the Lord, all nations! Extol him, all peoples!",
             },
+
             {
-                n: 12,
-                text: "as far as the east is from the west, so far does he remove our transgressions from us.",
-            },
-            {
-                n: 13,
-                text: "As a father shows compassion to his children, so the Lord shows compassion to those who fear him.",
+                n: 2,
+                text: "For great is his steadfast love toward us, and the faithfulness of the Lord endures forever. Praise the Lord!",
             },
         ],
     },
@@ -257,9 +274,9 @@ export const en = {
 
     offering: {
         title: "Tithes and Offerings",
-        subtitle: "1 Chronicles 29:16–18",
-        verses: "16 O Lord our God, all this abundance that we have provided for building you a house for your holy name comes from your hand and is all your own. 17 I know, my God, that you test the heart and have pleasure in uprightness. In the uprightness of my heart I have freely offered all these things, and now I have seen your people, who are present here, offering freely and joyously to you. 18 O Lord, the God of Abraham, Isaac, and Israel, our fathers, keep forever such purposes and thoughts in the hearts of your people, and direct their hearts toward you.",
-        parishioner: "",
+        subtitle: "1 Corinthians 16:2a",
+        verses: "On the first day of every week, each of you is to put something aside and store it up, as he may prosper, so that there will be no collecting when I come.",
+        parishioner: "Special Song by Pastor Roberto R.",
     },
 
     reflection: {
@@ -268,22 +285,24 @@ export const en = {
             {
                 id: 1,
                 paragraph:
-                    "This is a prayer David offered when he saw all the offerings the people had brought for the construction of the temple. David recognized that everything they were offering was something they had first received from God. It is God who provides us with everything we have, so it shouldn’t be difficult to give Him our offerings. After all, everything we have belongs to Him.",
+                    "Giving is not something we do lightly without reflecting before God. It is a conscious act of obedience and an act of praise and worship to God. Let us give according to what we have received, and we must reflect on the blessings we have received from God before giving.",
             },
             {
                 id: 2,
                 paragraph:
-                    "Once again, we see the importance of giving willingly and joyfully. God cares about our attitude when we bring our offerings. Let us always seek to give with our hearts turned toward God, toward His greatness, and remembering all the wonderful things He has given us. Let us praise God with our offerings!",
+                    "Each of us should bring our offering to the weekly meeting according to how we have been blessed. We give according to what God has provided for us, and we do so with gratitude for the blessings we have received from His hand. Let us bring our offerings to the temple and contribute to the growth of God’s work.",
             },
         ],
     },
+
+    special: "Special Song By brother Jaime Lizarraga",
 
     doxology: {
         tag: "message & doxology",
         title: "Sermon",
         subtitle: "Pastor Roberto Rodríguez Albavera",
-        titleText: "doxology of blessing • 1 Thessalonians 5:23–24",
-        text: "«23 Now may the God of peace himself sanctify you completely, and may your whole spirit and soul and body be kept blameless at the coming of our Lord Jesus Christ. 24 He who calls you is faithful; he will surely do it.»",
+        titleText: "doxology of blessing • Ephesians 6:23–24",
+        text: "«23 Peace be to the brothers, and love with faith, from God the Father and the Lord Jesus Christ. 24 Grace be with all who love our Lord Jesus Christ with love incorruptible.»",
     },
     communion: {
         title: "Communion and Pastoral Blessing",
@@ -295,15 +314,6 @@ export const en = {
         title: "Announcements",
         subtext: "upcoming activities and meetings",
         list: [
-            {
-                id: 1,
-                icon: "celebration",
-                leadBold: "Next Sunday, the 29th:",
-                leadText: "Thanksgiving Service.",
-                details:
-                    "Remember to invite someone, since this is an evangelistic event. Don't forget to pray for this activity. After the service, we'll stay for lunch. Each family should bring something to eat and some soft drinks (if anyone would like to bring dessert, that would be greatly appreciated).",
-            },
-
             {
                 id: 2,
                 icon: "groups1",
@@ -323,11 +333,17 @@ export const en = {
             },
         ],
     },
+
+    gathering: {
+        title: "Get Together",
+        text: "Everyone invited, Everyone Welcome",
+    },
 };
 
-type Songs = { first: string[]; second: string[] };
+type Songs = { first: string[]; second: string[]; third: string[] };
 
 export const songs: Songs = {
-    first: ["Loores Dar a Cristo el Rey", "Cristo Nuestra Gloria"],
-    second: ["No Soy Yo Sino Cristo En Mí", "Señor Mi Redentor y Roca"],
+    first: ["Cristo Nuestra Gloria", "Canción de la Trinidad"],
+    second: ["Nuestro Dios"],
+    third: ["Mi Alma Esperara", "Dame a Cristo"],
 };

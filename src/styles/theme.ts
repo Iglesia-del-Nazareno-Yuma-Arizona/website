@@ -63,6 +63,7 @@ export const theme = {
     },
 
     borderRadius: {
+        single: "1rem",
         card: "2rem",
         default: "1rem",
         lg: "2rem",
