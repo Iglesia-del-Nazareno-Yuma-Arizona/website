@@ -3,6 +3,7 @@ import { formatDate } from "../../utils/date";
 import { useTranslation } from "react-i18next";
 import church from "../../assets/IDN-front.webp";
 import { useDocumentTitle } from "../../hooks/useDocumentTitle";
+import { icons } from "../../assets/icons/index";
 
 const ProgramLanding = () => {
     useDocumentTitle("Programa - Idioma");
@@ -73,11 +74,9 @@ const ProgramLanding = () => {
                                 </div>
                             </S.LanguageInfo>
                             <S.ArrowIcon
-                                className="material-symbols-outlined"
-                                translate="no"
-                            >
-                                arrow_forward
-                            </S.ArrowIcon>
+                                $src={icons.arrow_forward}
+                                aria-hidden="true"
+                            />
                         </S.CardHeader>
                         <S.CardFooter>
                             <span>
@@ -107,11 +106,9 @@ const ProgramLanding = () => {
                                 </div>
                             </S.LanguageInfo>
                             <S.ArrowIcon
-                                className="material-symbols-outlined"
-                                translate="no"
-                            >
-                                arrow_forward
-                            </S.ArrowIcon>
+                                $src={icons.arrow_forward}
+                                aria-hidden="true"
+                            />
                         </S.CardHeader>
                         <S.CardFooter>
                             <span translate="no">

@@ -3,6 +3,8 @@ import arrow_forward from "../../assets/icons/arrow_forward.svg";
 import calendar from "../../assets/icons/calendar.svg";
 import campaign from "../../assets/icons/campaign.svg";
 import celebration from "../../assets/icons/celebration.svg";
+import christmas from "../../assets/icons/christmas.svg";
+import faith_hands from "../../assets/icons/faith_hands.svg";
 import favorite from "../../assets/icons/favorite.svg";
 import groups_men from "../../assets/icons/groups(men).svg";
 import groups_women from "../../assets/icons/groups(women).svg";
@@ -24,6 +26,8 @@ export const icons = {
     calendar,
     campaign,
     celebration,
+    christmas,
+    faith_hands,
     favorite,
     groups_men,
     groups_women,

@@ -6,3 +6,9 @@ export const divRow = css`
     gap: 0.5rem;
     font-size: calc(1rem - (sibling-count() * 0.1rem));
 `;
+
+export const iconMask = css<{ $src: string }>`
+    background-color: currentColor;
+    mask: url("${({ $src }) => $src}") no-repeat center / contain;
+    -webkit-mask: url("${({ $src }) => $src}") no-repeat center / contain;
+`;

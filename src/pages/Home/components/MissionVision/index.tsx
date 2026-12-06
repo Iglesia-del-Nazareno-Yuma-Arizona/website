@@ -14,7 +14,11 @@ const MissionVisionStatements = () => (
             {/* Mission Card */}
             <S.Card>
                 <S.CardHeader>
-                    <S.CardIcon src={icons.person} alt="" aria-hidden="true" />
+                    <S.CardIcon
+                        src={icons.person_celebrating}
+                        alt=""
+                        aria-hidden="true"
+                    />
                     <S.CardLabel>Misión</S.CardLabel>
                 </S.CardHeader>
 

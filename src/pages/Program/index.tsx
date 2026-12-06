@@ -12,6 +12,9 @@ import { useDocumentTitle } from "../../hooks/useDocumentTitle";
 import Miscellaneous, { type Announcement } from "./components/Miscellaneous";
 import { songs } from "./translation";
 
+// Icons
+import { icons } from "../../assets/icons/index";
+
 const Program = () => {
     useDocumentTitle("Programa - Orden del Culto");
     const { t, i18n } = useTranslation("program");
@@ -38,7 +41,7 @@ const Program = () => {
             <S.MetadataSection>
                 <S.BackBadgeLink to="/program">
                     <S.BackBadgeContent>
-                        <S.BackIcon>arrow_back</S.BackIcon>
+                        <S.BackIcon $src={icons.arrow_back} />
                         <S.BackText>{t("backButton")}</S.BackText>
                     </S.BackBadgeContent>
                 </S.BackBadgeLink>
@@ -47,22 +50,15 @@ const Program = () => {
                     <S.MainTitle>{t("mainHeading")}</S.MainTitle>
 
                     <S.PastorMetaRow>
-                        <span
-                            className="material-symbols-outlined meta-icon"
-                            translate="no"
-                        >
-                            person
-                        </span>
+                        <S.PastorIcon $src={icons.person} aria-hidden="true" />
                         <strong>{t("pastor")}</strong>
                     </S.PastorMetaRow>
 
                     <S.DateMetaRow>
-                        <span
-                            className="material-symbols-outlined meta-icon"
-                            translate="no"
-                        >
-                            calendar_today
-                        </span>
+                        <S.CalendarIcon
+                            $src={icons.calendar}
+                            aria-hidden="true"
+                        />
                         <span>{formatDate(i18n.language)}</span>
                     </S.DateMetaRow>
                 </S.MetadataHeader>
@@ -105,30 +101,22 @@ const Program = () => {
                         note={t("greeting")}
                     />
 
-                    {/* Bible Reading */}
-                    <BibleReading
-                        number={next()}
-                        title={t("reading2.title")}
-                        reference={t("reading2.reference")}
-                        verses={verses2}
-                    />
-
                     {/* Testimonials */}
-                    {/* <ProgramItem
+                    <ProgramItem
                         number={next()}
                         category="Comunión / Testimonies"
                         title={t("testimony.title")}
                         text={t("testimony.subtitle")}
-                        /> */}
+                    />
 
                     {/* Pastoral Prayer */}
-                    {/* <ProgramItem
+                    <ProgramItem
                         dot="secondary"
                         number={next()}
                         badge={t("prayer.intercession")}
                         title={t("prayer.title")}
                         text={t("prayer.subtitle")}
-                        /> */}
+                    />
 
                     {/* Coro */}
                     <Song
@@ -136,13 +124,6 @@ const Program = () => {
                         label={t("worship.title2")}
                         titles={songs.second}
                         note={t("greeting")}
-                    />
-
-                    <Miscellaneous
-                        number={next()}
-                        category="presentar / greeting"
-                        title="Invitados / Guests"
-                        subtext="Presentando a nuestros invitados / introducing our guests"
                     />
 
                     {/* Offerings & Tithes */}
@@ -153,20 +134,13 @@ const Program = () => {
                         verses={t("offering.verses")}
                         reflectionTitle={t("reflection.title")}
                         paragraphs={paragraphs}
-                        note={t("offering.parishioner")}
                     />
 
                     {/* Song */}
                     <Song
                         number={next()}
-                        label={t("worship.title1")}
+                        label={t("worship.title2")}
                         titles={songs.third}
-                    />
-
-                    <Miscellaneous
-                        number={next()}
-                        category="especial / special"
-                        title={t("special")}
                     />
 
                     {/* Doxology and pastoral blessing */}
@@ -187,15 +161,6 @@ const Program = () => {
                         title={t("announcements.title")}
                         subtext={t("announcements.subtext")}
                         items={announcements}
-                    />
-
-                    <Miscellaneous
-                        dot="primary"
-                        number={next()}
-                        category="celebración / celebration"
-                        icon="celebration"
-                        title={t("gathering.title")}
-                        subtext={t("gathering.text")}
                     />
                 </S.TimelineContainer>
             </S.SectionWrapper>
