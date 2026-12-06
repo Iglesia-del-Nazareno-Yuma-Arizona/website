@@ -26,7 +26,7 @@ const Program = () => {
 
     const verses = t("reading.verses", { returnObjects: true }) as Verse[];
 
-    const verses2 = t("reading2.verses", { returnObjects: true }) as Verse[];
+    /* const verses2 = t("reading2.verses", { returnObjects: true }) as Verse[]; */
     const paragraphs = t("reflection.paragraphs", {
         returnObjects: true,
     }) as Paragraph[];
