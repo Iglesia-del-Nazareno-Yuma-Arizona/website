@@ -1,6 +1,7 @@
 import styled, { css } from "styled-components";
 import { Link } from "react-router-dom";
 import { borderRadius, color } from "../../styles/theme";
+import { iconMask } from "../../styles/mixins";
 
 type OptionProps = { $open: boolean; $index: number };
 
@@ -149,7 +150,5 @@ export const Icon = styled.span<{ $src: string; $size?: number }>`
     flex-shrink: 0;
     width: ${({ $size = 18 }) => $size}px;
     height: ${({ $size = 18 }) => $size}px;
-    background-color: currentColor;
-    -webkit-mask: url("${({ $src }) => $src}") center / contain no-repeat;
-    mask: url("${({ $src }) => $src}") center / contain no-repeat;
+    ${iconMask};
 `;

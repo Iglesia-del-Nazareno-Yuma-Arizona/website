@@ -7,7 +7,7 @@ export const es = {
 
     liturgy: "liturgia dominical",
 
-    mainTitle: "Orden del Culto",
+    mainTitle: "Orden del Culto – Adviento",
 
     welcome: {
         title: "Bienvenida",
@@ -16,52 +16,31 @@ export const es = {
 
     reading: {
         title: "Lectura Bíblica",
-        reference: "Salmo 118:1–9, Lamentaciones 3:22–23",
+        reference: "Isasías 9:2–7",
         verses: [
             {
-                n: 1,
-                text: "Alabad a Jehová, porque él es bueno; Porque para siempre es su misericordia.",
-            },
-            {
                 n: 2,
-                text: "Diga ahora Israel, Que para siempre es su misericordia.",
+                text: "El pueblo que andaba en tinieblas vio gran luz; los que moraban en tierra de sombra de muerte, luz resplandeció sobre ellos.",
             },
             {
                 n: 3,
-                text: "Diga ahora la casa de Aarón, Que para siempre es su misericordia.",
+                text: "Multiplicaste la gente, y aumentaste la alegría. Se alegrarán delante de ti como se alegran en la siega, como se gozan cuando reparten despojos.",
             },
             {
                 n: 4,
-                text: "Digan ahora los que temen a Jehová, Que para siempre es su misericordia.",
+                text: "Porque tú quebraste su pesado yugo, y la vara de su hombro, y el cetro de su opresor, como en el día de Madián.",
             },
             {
                 n: 5,
-                text: "Desde la angustia invoqué a JAH, Y me respondió JAH, poniéndome en lugar espacioso.",
+                text: "Porque todo calzado que lleva el guerrero en el tumulto de la batalla, y todo manto revolcado en sangre, serán quemados, pasto del fuego.",
             },
             {
                 n: 6,
-                text: "Jehová está conmigo; no temeré Lo que me pueda hacer el hombre.",
+                text: "Porque un niño nos es nacido, hijo nos es dado, y el principado sobre su hombro; y se llamará su nombre Admirable, Consejero, Dios Fuerte, Padre Eterno, Príncipe de Paz.",
             },
             {
                 n: 7,
-                text: "Jehová está conmigo entre los que me ayudan; Por tanto, yo veré mi deseo en los que me aborrecen.",
-            },
-            {
-                n: 8,
-                text: "Mejor es confiar en Jehová Que confiar en el hombre.",
-            },
-            {
-                n: 9,
-                text: "Mejor es confiar en Jehová Que confiar en príncipes.",
-            },
-
-            {
-                n: 22,
-                text: "Por la misericordia de Jehová no hemos sido consumidos, porque nunca decayeron sus misericordias.",
-            },
-            {
-                n: 23,
-                text: "Nuevas son cada mañana; grande es tu fidelidad.",
+                text: "Lo dilatado de su imperio y la paz no tendrán límite, sobre el trono de David y sobre su reino, disponiéndolo y confirmándolo en juicio y en justicia desde ahora y para siempre. El celo de Jehová de los ejércitos hará esto.",
             },
         ],
     },
@@ -102,9 +81,9 @@ export const es = {
 
     offering: {
         title: "Presentación de Diezmos y ofrendas",
-        subtitle: "1 Corintios 16:2a",
-        verses: "El primer día de la semana, cada uno de ustedes aparte y guarde algún dinero conforme a sus ingresos.",
-        parishioner: "Canto Especial Pastor Roberto R.",
+        subtitle: "Proverbios  3:9–10",
+        verses: "9 Honra a Jehová con tus bienes, Y con las primicias de todos tus frutos; 10  Y serán llenos tus graneros con abundancia, Y tus lagares rebosarán de mosto.",
+        parishioner: "",
     },
 
     reflection: {
@@ -113,13 +92,13 @@ export const es = {
             {
                 id: 1,
                 paragraph:
-                    "La ofrenda no es algo que hacemos a la ligera sin meditar ante Dios. Es un acto consciente de obediencia y un acto de alabanza y adoración a Dios. Ofrendamos según lo recibido y debemos reflexionar sobre las bendiciones recibidas de parte de Dios antes de ofrendar.",
+                    "Antes de ofrendar, es muy importante que examinemos nuestra actitud y motivación. ¿Le estamos dando a Dios las primicias o le estamos dando sobras? ¿Lo hacemos con un corazón lleno de gratitud o por compromiso? Más que la cantidad de lo que ofrendamos, a Dios le importa la actitud con la cual traemos nuestras ofrendas ante él.",
             },
 
             {
                 id: 2,
                 paragraph:
-                    "Cada uno debe traer su ofrenda a la reunión semanal según haya sido prosperado. Damos conforme a lo que Dios nos ha provisto y lo hacemos con gratitud por las bendiciones que hemos recibido de su mano. Llevemos nuestras ofrendas al templo y contribuyamos al crecimiento de la obra de Dios.",
+                    "Honramos a Dios cuando traemos ante él los primeros frutos de nuestro trabajo y esfuerzo. Dios es quien nos suple lo que necesitamos, todo viene de él y él merece que le ofrendemos lo mejor. Honremos hoy a Dios con nuestras ofrendas y con corazones llenos de gratitud y adoración por todas sus bondades.",
             },
         ],
     },
@@ -146,20 +125,28 @@ export const es = {
         list: [
             {
                 id: 2,
-                icon: "groups1",
-                leadBold: "Varones:",
-                leadText: "Primera reunión varonil.",
-                details:
-                    "No olviden que este próximo 05 de diciembre tendremos nuestra primera reunión. Tenemos que ponernos de acuerdo a que horas y en donde. Ánimo!",
+                icon: "faith_hands",
+                leadBold: "Promesas de fe",
+                leadText: "",
+                details: "",
             },
 
             {
                 id: 3,
-                icon: "groups2",
+                icon: "groups_women",
                 leadBold: "Damas:",
                 leadText: "Reunión de mujeres.",
                 details:
                     "El sábado 12 de diciembre tendrán su primera reunión. Consulten con la pastora América para más información.",
+            },
+
+            {
+                id: 4,
+                icon: "christmas",
+                leadBold: "Navidad:",
+                leadText: "Servicio Navideño",
+                details:
+                    "Domingo 20 del mes en curso tendremos nuestro Servicio Navideño. Será de traje… y de traje a un invitado también.",
             },
         ],
     },
@@ -179,7 +166,7 @@ export const en = {
 
     liturgy: "Sunday Liturgy",
 
-    mainTitle: "Order of Worship",
+    mainTitle: "Order of Worship – Advent",
 
     welcome: {
         title: "Welcome",
@@ -188,52 +175,31 @@ export const en = {
 
     reading: {
         title: "Bible Reading",
-        reference: "Psalm 118:1–9, Lamentations 3:22–23",
+        reference: "Isaiah 9:2–7",
         verses: [
             {
-                n: 1,
-                text: "Oh give thanks to the Lord, for he is good; for his steadfast love endures forever!",
-            },
-            {
                 n: 2,
-                text: "Let Israel say, “His steadfast love endures forever.”",
+                text: "The people who walked in darkness have seen a great light; those who dwelt in a land of deep darkness, on them has light shone.",
             },
             {
                 n: 3,
-                text: "Let the house of Aaron say, “His steadfast love endures forever.”",
+                text: "You have multiplied the nation; you have increased its joy; they rejoice before you as with joy at the harvest, as they are glad when they divide the spoil.",
             },
             {
                 n: 4,
-                text: "Let those who fear the Lord say, “His steadfast love endures forever.”",
+                text: "For the yoke of his burden, and the staff for his shoulder, the rod of his oppressor, you have broken as on the day of Midian.",
             },
             {
                 n: 5,
-                text: "Out of my distress I called on the Lord; the Lord answered me and set me free.",
+                text: "For every boot of the tramping warrior in battle tumult and every garment rolled in blood will be burned as fuel for the fire.",
             },
             {
                 n: 6,
-                text: "The Lord is on my side; I will not fear. What can man do to me?",
+                text: "For to us a child is born, to us a son is given; and the government shall be upon his shoulder, and his name shall be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace.",
             },
             {
                 n: 7,
-                text: "The Lord is on my side as my helper; I shall look in triumph on those who hate me.",
-            },
-            {
-                n: 8,
-                text: "It is better to take refuge in the Lord than to trust in man.",
-            },
-            {
-                n: 9,
-                text: "It is better to take refuge in the Lord than to trust in princes.",
-            },
-
-            {
-                n: 22,
-                text: "The steadfast love of the Lord never ceases; his mercies never come to an end;",
-            },
-            {
-                n: 23,
-                text: "they are new every morning; great is your faithfulness.",
+                text: "Of the increase of his government and of peace there will be no end, on the throne of David and over his kingdom, to establish it and to uphold it with justice and with righteousness from this time forth and forevermore. The zeal of the Lord of hosts will do this.",
             },
         ],
     },
@@ -274,8 +240,8 @@ export const en = {
 
     offering: {
         title: "Tithes and Offerings",
-        subtitle: "1 Corinthians 16:2a",
-        verses: "On the first day of every week, each of you is to put something aside and store it up, as he may prosper, so that there will be no collecting when I come.",
+        subtitle: "Proverbs 3:9–10",
+        verses: "9  Honor the Lord with your wealth and with the firstfruits of all your produce; 10  then your barns will be filled with plenty,     and your vats will be bursting with wine.",
         parishioner: "Special Song by Pastor Roberto R.",
     },
 
@@ -285,12 +251,12 @@ export const en = {
             {
                 id: 1,
                 paragraph:
-                    "Giving is not something we do lightly without reflecting before God. It is a conscious act of obedience and an act of praise and worship to God. Let us give according to what we have received, and we must reflect on the blessings we have received from God before giving.",
+                    "Before we give an offering, it is very important that we examine our attitude and motivation. Are we giving God the firstfruits, or are we giving Him leftovers? Do we do it with a heart full of gratitude, or out of obligation? More than the amount we give, God cares about the attitude with which we bring our offerings before Him.",
             },
             {
                 id: 2,
                 paragraph:
-                    "Each of us should bring our offering to the weekly meeting according to how we have been blessed. We give according to what God has provided for us, and we do so with gratitude for the blessings we have received from His hand. Let us bring our offerings to the temple and contribute to the growth of God’s work.",
+                    "We honor God when we bring before Him the first fruits of our labor and effort. God is the One who provides us with what we need; everything comes from Him, and He deserves the very best we have to offer. Let us honor God today with our offerings and with hearts full of gratitude and worship for all His goodness.",
             },
         ],
     },
@@ -316,7 +282,7 @@ export const en = {
         list: [
             {
                 id: 2,
-                icon: "groups1",
+                icon: "groups_men",
                 leadBold: "Men:",
                 leadText: "First Men's meeting.",
                 details:
@@ -325,7 +291,7 @@ export const en = {
 
             {
                 id: 3,
-                icon: "groups2",
+                icon: "groups_women",
                 leadBold: "Ladies:",
                 leadText: "Women's meeting.",
                 details:
@@ -343,7 +309,7 @@ export const en = {
 type Songs = { first: string[]; second: string[]; third: string[] };
 
 export const songs: Songs = {
-    first: ["Cristo Nuestra Gloria", "Canción de la Trinidad"],
-    second: ["Nuestro Dios"],
-    third: ["Mi Alma Esperara", "Dame a Cristo"],
+    first: ["Al que es Digno", "Suenan Dulces Himnos"],
+    second: ["Al Mundo Paz"],
+    third: ["Noche de Paz"],
 };

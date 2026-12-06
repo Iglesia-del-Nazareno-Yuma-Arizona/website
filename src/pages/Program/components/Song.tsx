@@ -1,6 +1,7 @@
 import LiturgyItem from "./LiturgyItem";
 import { Fragment } from "react";
 import * as S from "../styles";
+import { icons } from "../../../assets/icons/index";
 
 type SongProps = {
     number: string;
@@ -15,10 +16,7 @@ const Song = ({ number, label, titles, note }: SongProps) => (
 
         <S.SongListGroup>
             <S.SongRow>
-                <span className="material-symbols-outlined" translate="no">
-                    music_note
-                </span>
-
+                <S.MusicIcon $src={icons.music_note} aria-hidden="true" />
                 {titles.map((title, i) => (
                     <Fragment key={title}>
                         {i > 0 && <span className="divider"> – </span>}

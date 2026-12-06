@@ -3,17 +3,14 @@ import { useEffect, useState } from "react";
 import * as S from "./styles";
 
 // Icons
-import programIcon from "../../assets/program_icon.svg";
-import notificationIcon from "../../assets/notification.svg";
-import homeIcon from "../../assets/home_icon.svg";
-import addIcon from "../../assets/plus_icon.svg";
+import { icons } from "../../assets/icons/index";
 /* import translateIcon from "../../assets/translate_icon.svg"; */
 
 // Link Paths
 const links = [
-    { to: "/program", icon: programIcon, label: "Programa" },
-    { to: "/announcements", icon: notificationIcon, label: "Anuncios" },
-    { to: "/", icon: homeIcon, label: "Inicio" },
+    { to: "/program", icon: icons.program_icon, label: "Programa" },
+    { to: "/announcements", icon: icons.notification, label: "Anuncios" },
+    { to: "/", icon: icons.home_icon, label: "Inicio" },
 ];
 
 export default function FloatingMenu() {
@@ -46,7 +43,7 @@ export default function FloatingMenu() {
                 onClick={() => setOpen((o) => !o)}
             >
                 <S.ToggleIcon $open={open} aria-hidden="true">
-                    <S.Icon $src={addIcon} $size={20} />
+                    <S.Icon $src={icons.plus_icon} $size={20} />
                 </S.ToggleIcon>
                 Menú
             </S.Trigger>

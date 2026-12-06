@@ -3,19 +3,11 @@ import LiturgyItem from "./LiturgyItem";
 import type { Dot } from "./LiturgyItem";
 
 // Icons for announcements
-import celebration from "../../../assets/celebration.svg";
-import groups1 from "../../../assets/groups(men).svg";
-import groups2 from "../../../assets/groups(women).svg";
-
-const ICONS: Record<string, string> = {
-    celebration,
-    groups1,
-    groups2,
-};
+import { icons, type IconName } from "../../../assets/icons/index";
 
 export type Announcement = {
     id: number;
-    icon: string;
+    icon: IconName;
     leadBold: string;
     leadText: string;
     details: string;
@@ -25,7 +17,7 @@ type MiscellaneousProps = {
     dot?: Dot; // For the timeline dot
     number?: string;
     category?: string;
-    icon?: string;
+    icon?: IconName;
     title?: string;
     subtext?: string;
     items?: Announcement[];
@@ -43,13 +35,13 @@ const Miscellaneous = ({
     <LiturgyItem dot={dot} number={number} category={category}>
         <S.LiturgyTitle>{title}</S.LiturgyTitle>
         <S.DivRow>
-            <span
-                className="material-symbols-outlined meta-icon"
-                translate="no"
-            >
-                {icon}
-            </span>
-
+            {icon && (
+                <S.MetaIcon
+                    className="meta-icon"
+                    $src={icons[icon]}
+                    aria-hidden="true"
+                />
+            )}
             <S.MiscellaneousSubheader>{subtext}</S.MiscellaneousSubheader>
         </S.DivRow>
         {items && (
@@ -57,7 +49,7 @@ const Miscellaneous = ({
                 {items.map((item, i) => (
                     <S.AnnouncementsRow key={item.id} $hasDivider={i > 0}>
                         <S.AnnouncementIcon
-                            src={ICONS[item.icon] ?? celebration}
+                            src={icons[item.icon] ?? icons.celebration}
                             alt=""
                         />
                         <S.AnnouncementBody>
@@ -79,7 +71,7 @@ export default Miscellaneous;
 
 /* And this can be used in the following way o
  *
- * 
+ *
     <Miscellaneous
     dot="primary"
     number={next()}

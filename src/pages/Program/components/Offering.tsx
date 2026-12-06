@@ -1,5 +1,6 @@
 import LiturgyItem from "./LiturgyItem";
 import * as S from "../styles";
+import { icons } from "../../../assets/icons/index";
 
 export type Paragraph = { id: number; paragraph: string };
 
@@ -44,9 +45,7 @@ const Offering = ({
 
         {note && (
             <S.NoteBanner>
-                <span className="material-symbols-outlined" translate="no">
-                    info
-                </span>
+                <S.InfoIcon $src={icons.info_icon} aria-hidden="true" />
                 <span>{note}</span>
             </S.NoteBanner>
         )}

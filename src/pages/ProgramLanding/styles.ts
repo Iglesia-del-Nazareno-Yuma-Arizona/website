@@ -1,6 +1,7 @@
 import styled from "styled-components";
 import { borderRadius, color } from "../../styles/theme";
 import { Link } from "react-router-dom";
+import { iconMask } from "../../styles/mixins";
 
 // --- Components ---
 
@@ -210,9 +211,13 @@ export const LangDescription = styled.p`
     margin: 5px 0 0;
 `;
 
-export const ArrowIcon = styled.span`
+export const ArrowIcon = styled.span<{ $src: string }>`
+    display: inline-block;
+    width: 1.25rem;
+    height: 1.25rem;
+    flex-shrink: 0;
     color: ${color("outline")};
-    font-size: 1.25rem;
+    ${iconMask};
     transition: color 0.15s ease;
 `;
 

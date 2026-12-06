@@ -1,7 +1,7 @@
 import styled from "styled-components";
 import { borderRadius, color } from "../../styles/theme";
 import { Link } from "react-router-dom";
-import { divRow } from "../../styles/mixins";
+import { divRow, iconMask } from "../../styles/mixins";
 
 // --- Layout & Container ---
 
@@ -54,12 +54,11 @@ export const BackBadgeContent = styled.div`
     gap: 0.5rem;
 `;
 
-export const BackIcon = styled.span.attrs({
-    className: "material-symbols-outlined",
-})`
-    font-size: 0.875rem;
-    font-weight: 600;
+export const BackIcon = styled.span<{ $src: string }>`
+    width: 0.875rem;
+    height: 0.875rem;
     color: ${color("secondary")};
+    ${iconMask};
     transition: transform 0.15s ease;
 `;
 
@@ -99,11 +98,15 @@ export const PastorMetaRow = styled.p`
         font-weight: 500;
         color: ${color("onSurface")};
     }
+`;
 
-    .meta-icon {
-        font-size: 0.875rem;
-        color: ${color("secondary")};
-    }
+export const PastorIcon = styled.span<{ $src: string }>`
+    display: inline-block;
+    width: 0.875rem;
+    height: 0.875rem;
+    flex-shrink: 0;
+    color: ${color("secondary")};
+    ${iconMask};
 `;
 
 export const DateMetaRow = styled.p`
@@ -113,11 +116,15 @@ export const DateMetaRow = styled.p`
     display: flex;
     align-items: center;
     gap: 0.375rem;
+`;
 
-    .meta-icon {
-        font-size: 0.875rem;
-        color: ${color("outline")};
-    }
+export const CalendarIcon = styled.span<{ $src: string }>`
+    display: inline-block;
+    width: 0.875rem;
+    height: 0.875rem;
+    flex-shrink: 0;
+    color: ${color("outline")};
+    ${iconMask};
 `;
 
 // --- Liturgy Section ---
@@ -336,12 +343,23 @@ export const SongRow = styled.div`
     }
 `;
 
+export const MusicIcon = styled.span<{ $src: string }>`
+    width: 1.5rem;
+    height: 1.5rem;
+    color: ${color("secondary")};
+    ${iconMask};
+`;
+
 export const DivRow = styled.div`
     ${divRow};
+`;
 
-    span {
-        font-size: 1.5rem;
-    }
+export const MetaIcon = styled.span<{ $src: string }>`
+    display: inline-block;
+    flex-shrink: 0;
+    width: 1.5rem;
+    height: 1.5rem;
+    ${iconMask};
 `;
 
 export const GreetingTimeTag = styled.p`
@@ -387,12 +405,13 @@ export const NoteBanner = styled.div`
     display: flex;
     align-items: center;
     gap: 0.375rem;
+`;
 
-    span.material-symbols-outlined {
-        font-size: 0.875rem;
-        color: ${color("secondary")};
-        font-style: normal;
-    }
+export const InfoIcon = styled.span<{ $src: string }>`
+    width: 0.875rem;
+    height: 0.875rem;
+    color: ${color("secondary")};
+    ${iconMask};
 `;
 
 export const DoxologyBox = styled.div`
