@@ -282,20 +282,28 @@ export const en = {
         list: [
             {
                 id: 2,
-                icon: "groups_men",
-                leadBold: "Men:",
-                leadText: "First Men's meeting.",
-                details:
-                    "Don't forget that we'll be having our first meeting on December 5. We need to decide on the time and place. Keep up the good work!",
+                icon: "faith_hands",
+                leadBold: "Promises of Faith",
+                leadText: "",
+                details: "",
             },
 
             {
                 id: 3,
                 icon: "groups_women",
-                leadBold: "Ladies:",
-                leadText: "Women's meeting.",
+                leadBold: "Damas:",
+                leadText: "Reunión de mujeres.",
                 details:
-                    "Their first meeting will be held on Saturday, December 12. Please contact Pastor América for more information.",
+                    "El sábado 12 de diciembre tendrán su primera reunión. Consulten con la pastora América para más información.",
+            },
+
+            {
+                id: 4,
+                icon: "christmas",
+                leadBold: "Christmas:",
+                leadText: "Christams Service",
+                details:
+                    "On Sunday, the 20th of this month, we will hold our Christmas Service. Please bring food and a guest as well.",
             },
         ],
     },
