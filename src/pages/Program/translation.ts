@@ -146,7 +146,7 @@ export const es = {
         list: [
             {
                 id: 2,
-                icon: "groups1",
+                icon: "groups_men",
                 leadBold: "Varones:",
                 leadText: "Primera reunión varonil.",
                 details:
@@ -155,7 +155,7 @@ export const es = {
 
             {
                 id: 3,
-                icon: "groups2",
+                icon: "groups_women",
                 leadBold: "Damas:",
                 leadText: "Reunión de mujeres.",
                 details:
@@ -316,7 +316,7 @@ export const en = {
         list: [
             {
                 id: 2,
-                icon: "groups1",
+                icon: "groups_men",
                 leadBold: "Men:",
                 leadText: "First Men's meeting.",
                 details:
@@ -325,7 +325,7 @@ export const en = {
 
             {
                 id: 3,
-                icon: "groups2",
+                icon: "groups_women",
                 leadBold: "Ladies:",
                 leadText: "Women's meeting.",
                 details:

@@ -1,8 +1,7 @@
 import * as S from "./styles";
 
 // Icons
-import person from "../../../../assets/person_celebrating.svg";
-import vision from "../../../../assets/vision.svg";
+import { icons } from "../../../../assets/icons/index";
 
 const MissionVisionStatements = () => (
     <S.SectionContainer>
@@ -15,7 +14,7 @@ const MissionVisionStatements = () => (
             {/* Mission Card */}
             <S.Card>
                 <S.CardHeader>
-                    <S.CardIcon src={person} alt="" aria-hidden="true" />
+                    <S.CardIcon src={icons.person} alt="" aria-hidden="true" />
                     <S.CardLabel>Misión</S.CardLabel>
                 </S.CardHeader>
 
@@ -28,7 +27,7 @@ const MissionVisionStatements = () => (
 
             <S.Card>
                 <S.CardHeader>
-                    <S.CardIcon src={vision} alt="" aria-hidden="true" />
+                    <S.CardIcon src={icons.vision} alt="" aria-hidden="true" />
                     <S.CardLabel>Visión</S.CardLabel>
                 </S.CardHeader>
 

@@ -338,10 +338,16 @@ export const SongRow = styled.div`
 
 export const DivRow = styled.div`
     ${divRow};
+`;
 
-    span {
-        font-size: 1.5rem;
-    }
+export const MetaIcon = styled.span<{ $src: string }>`
+    display: inline-block;
+    flex-shrink: 0;
+    width: 1.5rem;
+    height: 1.5rem;
+    background-color: currentColor;
+    -webkit-mask: url("${({ $src }) => $src}") center / contain no-repeat;
+    mask: url("${({ $src }) => $src}") center / contain no-repeat;
 `;
 
 export const GreetingTimeTag = styled.p`
