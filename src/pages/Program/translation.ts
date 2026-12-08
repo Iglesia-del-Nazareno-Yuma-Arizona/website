@@ -291,10 +291,10 @@ export const en = {
             {
                 id: 3,
                 icon: "groups_women",
-                leadBold: "Damas:",
-                leadText: "Reunión de mujeres.",
+                leadBold: "Women:",
+                leadText: "Ladies Fellowship Gathering",
                 details:
-                    "El sábado 12 de diciembre tendrán su primera reunión. Consulten con la pastora América para más información.",
+                    "On Saturday, December 12th, the ladies will hold their first meeting. Please consult América for further information.",
             },
 
             {
