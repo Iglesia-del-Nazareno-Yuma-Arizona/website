@@ -132,6 +132,11 @@ export const CardTitle = styled.h2`
     }
 `;
 
+export const DateTime = styled.span`
+    font-size: 15px;
+    font-weight: 500;
+    color: ${color("announcementsDateTimeText")};
+`;
 export const CardDescription = styled.p`
     margin: 0;
     font-size: 1rem;

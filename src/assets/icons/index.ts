@@ -19,6 +19,8 @@ import plus_icon from "../../assets/icons/plus_icon.svg";
 import program_icon from "../../assets/icons/program_icon.svg";
 import translate_icon from "../../assets/icons/translate_icon.svg";
 import vision from "../../assets/icons/vision.svg";
+import meeting from "../../assets/icons/meeting.svg";
+import food from "../../assets/icons/food.svg";
 
 export const icons = {
     arrow_back,
@@ -42,6 +44,8 @@ export const icons = {
     program_icon,
     translate_icon,
     vision,
+    meeting,
+    food,
 };
 
 export type IconName = keyof typeof icons;

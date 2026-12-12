@@ -16,31 +16,23 @@ export const es = {
 
     reading: {
         title: "Lectura Bíblica",
-        reference: "Isasías 9:2–7",
+        reference: "Sal. 118:24; Fil. 4:4; Habacuc 3:17–18; Sal. 9:2",
         verses: [
             {
-                n: 2,
-                text: "El pueblo que andaba en tinieblas vio gran luz; los que moraban en tierra de sombra de muerte, luz resplandeció sobre ellos.",
-            },
-            {
-                n: 3,
-                text: "Multiplicaste la gente, y aumentaste la alegría. Se alegrarán delante de ti como se alegran en la siega, como se gozan cuando reparten despojos.",
+                n: 24,
+                text: "Este es el día que el Señor ha hecho; Regocijémonos y alegrémonos en él.",
             },
             {
                 n: 4,
-                text: "Porque tú quebraste su pesado yugo, y la vara de su hombro, y el cetro de su opresor, como en el día de Madián.",
+                text: "Regocíjense en el Señor siempre. Otra vez lo diré: ¡Regocíjense!",
             },
             {
-                n: 5,
-                text: "Porque todo calzado que lleva el guerrero en el tumulto de la batalla, y todo manto revolcado en sangre, serán quemados, pasto del fuego.",
+                n: 17,
+                text: "Aunque la higuera no eche brotes, Ni haya fruto en las viñas; Aunque falte el producto del olivo, Y los campos no produzcan alimento; Aunque falten las ovejas del redil, Y no haya vacas en los establos,",
             },
             {
-                n: 6,
-                text: "Porque un niño nos es nacido, hijo nos es dado, y el principado sobre su hombro; y se llamará su nombre Admirable, Consejero, Dios Fuerte, Padre Eterno, Príncipe de Paz.",
-            },
-            {
-                n: 7,
-                text: "Lo dilatado de su imperio y la paz no tendrán límite, sobre el trono de David y sobre su reino, disponiéndolo y confirmándolo en juicio y en justicia desde ahora y para siempre. El celo de Jehová de los ejércitos hará esto.",
+                n: 18,
+                text: "Con todo yo me alegraré en el Señor, Me regocijaré en el Dios de mi salvación.",
             },
         ],
     },
@@ -81,8 +73,8 @@ export const es = {
 
     offering: {
         title: "Presentación de Diezmos y ofrendas",
-        subtitle: "Proverbios  3:9–10",
-        verses: "9 Honra a Jehová con tus bienes, Y con las primicias de todos tus frutos; 10  Y serán llenos tus graneros con abundancia, Y tus lagares rebosarán de mosto.",
+        subtitle: "Filipenses 2:5–11",
+        verses: "5 Haya, pues, en ustedes esta actitud que hubo también en Cristo Jesús, 6 el cual, aunque existía en forma de Dios, no consideró el ser igual a Dios como algo a qué aferrarse, 7 sino que se despojó a Sí mismo tomando forma de siervo, haciéndose semejante a los hombres. 8 Y hallándose en forma de hombre, se humilló Él mismo, haciéndose obediente hasta la muerte, y muerte de cruz. 9 Por lo cual Dios también lo exaltó hasta lo sumo, y le confirió el nombre que es sobre todo nombre, 10 para que al nombre de Jesús se doble toda rodilla de los que están en el cielo, y en la tierra, y debajo de la tierra, 11 y toda lengua confiese que Jesucristo es Señor, para gloria de Dios Padre.",
         parishioner: "",
     },
 
@@ -92,25 +84,25 @@ export const es = {
             {
                 id: 1,
                 paragraph:
-                    "Antes de ofrendar, es muy importante que examinemos nuestra actitud y motivación. ¿Le estamos dando a Dios las primicias o le estamos dando sobras? ¿Lo hacemos con un corazón lleno de gratitud o por compromiso? Más que la cantidad de lo que ofrendamos, a Dios le importa la actitud con la cual traemos nuestras ofrendas ante él.",
+                    "Aunque Jesús tenía la naturaleza de Dios, no se aferró a sus privilegios, sino que tomó forma de siervo y vino al mundo como hombre. Él, siendo Rey, decidió servir. Siendo Señor, decidió hacerse humilde. Jesús se humilló aún más, haciéndose obediente hasta la muerte, y muerte de cruz. Su sacrificio no fue un accidente ni una derrota. Fue una entrega voluntaria, motivada por amor y obediencia al Padre, para llevar a cabo nuestra redención.",
             },
 
             {
                 id: 2,
                 paragraph:
-                    "Honramos a Dios cuando traemos ante él los primeros frutos de nuestro trabajo y esfuerzo. Dios es quien nos suple lo que necesitamos, todo viene de él y él merece que le ofrendemos lo mejor. Honremos hoy a Dios con nuestras ofrendas y con corazones llenos de gratitud y adoración por todas sus bondades.",
+                    "Este versículo nos permite comprender algo maravilloso: la entrega de Jesús no solamente fue un acto de sufrimiento, sino también una ofrenda de amor y obediencia que agradó al Padre. Hoy, al contemplar lo que Cristo hizo por nosotros, debemos preguntarnos: ¿Qué estamos ofreciendo nosotros a Dios? No podemos pagar el precio que Cristo pagó, ni añadir nada a su obra redentora. Pero sí podemos responder a su amor entregándole nuestra vida, nuestro corazón, nuestra voluntad y nuestro servicio.",
             },
         ],
     },
 
-    special: "Canto Especial por el hermano Jaime Lizarraga",
+    special: "",
 
     doxology: {
         tag: "mensaje & doxología",
         title: "Sermón",
         subtitle: "Roberto Rodríguez Albavera, Pastor",
-        titleText: "doxología de bendición • Efesios 6:23–24",
-        text: "«23 Paz sea a los hermanos, y amor con fe, de Dios Padre y del Señor Jesucristo. 24 La gracia sea con todos los que aman a nuestro Señor Jesucristo con amor inalterable. Amén.»",
+        titleText: "doxología de bendición • 1 Corintios 16:13–14",
+        text: "«13 Estén alerta, permanezcan firmes en la fe, pórtense varonilmente, sean fuertes. 14 Todas sus cosas sean hechas con amor.»",
     },
 
     communion: {
@@ -122,6 +114,7 @@ export const es = {
     announcements: {
         title: "Avisos",
         subtext: "actividades y reuniones próximas",
+        buttonText: "Presione para más detalles",
         list: [
             {
                 id: 2,
@@ -133,11 +126,10 @@ export const es = {
 
             {
                 id: 3,
-                icon: "groups_women",
-                leadBold: "Damas:",
-                leadText: "Reunión de mujeres.",
-                details:
-                    "El sábado 12 de diciembre tendrán su primera reunión. Consulten con la pastora América para más información.",
+                icon: "food",
+                leadBold: "Pastores:",
+                leadText: "Cena Navideña",
+                details: "",
             },
 
             {
@@ -145,8 +137,14 @@ export const es = {
                 icon: "christmas",
                 leadBold: "Navidad:",
                 leadText: "Servicio Navideño",
-                details:
-                    "Domingo 20 del mes en curso tendremos nuestro Servicio Navideño. Será de traje… y de traje a un invitado también.",
+                details: "",
+            },
+            {
+                id: 5,
+                icon: "meeting",
+                leadBold: "Junta Oficial:",
+                leadText: "Reunión",
+                details: "",
             },
         ],
     },
@@ -175,31 +173,23 @@ export const en = {
 
     reading: {
         title: "Bible Reading",
-        reference: "Isaiah 9:2–7",
+        reference: "Ps. 118:24; Phil. 4:4; Habakkuk 3:17–18; Ps. 9:2",
         verses: [
             {
-                n: 2,
-                text: "The people who walked in darkness have seen a great light; those who dwelt in a land of deep darkness, on them has light shone.",
-            },
-            {
-                n: 3,
-                text: "You have multiplied the nation; you have increased its joy; they rejoice before you as with joy at the harvest, as they are glad when they divide the spoil.",
+                n: 24,
+                text: "This is the day that the Lord has made; let us rejoice and be glad in it.",
             },
             {
                 n: 4,
-                text: "For the yoke of his burden, and the staff for his shoulder, the rod of his oppressor, you have broken as on the day of Midian.",
+                text: "Rejoice in the Lord always; again I will say, rejoice.",
             },
             {
-                n: 5,
-                text: "For every boot of the tramping warrior in battle tumult and every garment rolled in blood will be burned as fuel for the fire.",
+                n: 17,
+                text: "Though the fig tree should not blossom, nor fruit be on the vines, the produce of the olive fail and the fields yield no food, the flock be cut off from the fold and there be no herd in the stalls,",
             },
             {
-                n: 6,
-                text: "For to us a child is born, to us a son is given; and the government shall be upon his shoulder, and his name shall be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace.",
-            },
-            {
-                n: 7,
-                text: "Of the increase of his government and of peace there will be no end, on the throne of David and over his kingdom, to establish it and to uphold it with justice and with righteousness from this time forth and forevermore. The zeal of the Lord of hosts will do this.",
+                n: 18,
+                text: "yet I will rejoice in the Lord; I will take joy in the God of my salvation.",
             },
         ],
     },
@@ -240,9 +230,9 @@ export const en = {
 
     offering: {
         title: "Tithes and Offerings",
-        subtitle: "Proverbs 3:9–10",
-        verses: "9  Honor the Lord with your wealth and with the firstfruits of all your produce; 10  then your barns will be filled with plenty,     and your vats will be bursting with wine.",
-        parishioner: "Special Song by Pastor Roberto R.",
+        subtitle: "Philippians 2:5–11",
+        verses: "5 Have this mind among yourselves, which is yours in Christ Jesus, 6 who, though he was in the form of God, did not count equality with God a thing to be grasped, 7 but emptied himself, by taking the form of a servant, being born in the likeness of men. 8 And being found in human form, he humbled himself by becoming obedient to the point of death, even death on a cross. 9 Therefore God has highly exalted him and bestowed on him the name that is above every name, 10 so that at the name of Jesus every knee should bow, in heaven and on earth and under the earth, 11 and every tongue confess that Jesus Christ is Lord, to the glory of God the Father.",
+        parishioner: "",
     },
 
     reflection: {
@@ -251,24 +241,24 @@ export const en = {
             {
                 id: 1,
                 paragraph:
-                    "Before we give an offering, it is very important that we examine our attitude and motivation. Are we giving God the firstfruits, or are we giving Him leftovers? Do we do it with a heart full of gratitude, or out of obligation? More than the amount we give, God cares about the attitude with which we bring our offerings before Him.",
+                    "Although Jesus had the nature of God, He did not cling to His privileges, but took the form of a servant and came into the world as a man. He, though a King, chose to serve. Though a Lord, He chose to humble Himself. Jesus humbled Himself even further, becoming obedient to the point of death—even death on a cross. His sacrifice was neither an accident nor a defeat. It was a voluntary act of self-sacrifice, motivated by love and obedience to the Father, to bring about our redemption.",
             },
             {
                 id: 2,
                 paragraph:
-                    "We honor God when we bring before Him the first fruits of our labor and effort. God is the One who provides us with what we need; everything comes from Him, and He deserves the very best we have to offer. Let us honor God today with our offerings and with hearts full of gratitude and worship for all His goodness.",
+                    "This verse helps us understand something wonderful: Jesus’ sacrifice was not only an act of suffering but also an offering of love and obedience that pleased the Father. Today, as we contemplate what Christ did for us, we must ask ourselves: What are we offering to God? We cannot pay the price that Christ paid, nor can we add anything to His redemptive work. But we can respond to His love by surrendering our lives, our hearts, our wills, and our service to Him.",
             },
         ],
     },
 
-    special: "Special Song By brother Jaime Lizarraga",
+    special: "",
 
     doxology: {
         tag: "message & doxology",
         title: "Sermon",
         subtitle: "Pastor Roberto Rodríguez Albavera",
-        titleText: "doxology of blessing • Ephesians 6:23–24",
-        text: "«23 Peace be to the brothers, and love with faith, from God the Father and the Lord Jesus Christ. 24 Grace be with all who love our Lord Jesus Christ with love incorruptible.»",
+        titleText: "doxology of blessing • 1 Corinthians 16:13–14",
+        text: "«13 Be watchful, stand firm in the faith, act like men, be strong. 14 Let all that you do be done in love.»",
     },
     communion: {
         title: "Communion and Pastoral Blessing",
@@ -279,6 +269,7 @@ export const en = {
     announcements: {
         title: "Announcements",
         subtext: "upcoming activities and meetings",
+        buttonText: "Tap here for details",
         list: [
             {
                 id: 2,
@@ -290,20 +281,25 @@ export const en = {
 
             {
                 id: 3,
-                icon: "groups_women",
-                leadBold: "Damas:",
-                leadText: "Reunión de mujeres.",
-                details:
-                    "El sábado 12 de diciembre tendrán su primera reunión. Consulten con la pastora América para más información.",
+                icon: "food",
+                leadBold: "Pastors:",
+                leadText: "Christmas Dinner",
+                details: "",
             },
 
             {
                 id: 4,
                 icon: "christmas",
                 leadBold: "Christmas:",
-                leadText: "Christams Service",
-                details:
-                    "On Sunday, the 20th of this month, we will hold our Christmas Service. Please bring food and a guest as well.",
+                leadText: "Holiday Service",
+                details: "",
+            },
+            {
+                id: 5,
+                icon: "meeting",
+                leadBold: "Church Board:",
+                leadText: "Meeting",
+                details: "",
             },
         ],
     },
@@ -317,7 +313,7 @@ export const en = {
 type Songs = { first: string[]; second: string[]; third: string[] };
 
 export const songs: Songs = {
-    first: ["Al que es Digno", "Suenan Dulces Himnos"],
+    first: ["El Dios que Adoramos", "Venid Fieles Todos"],
     second: ["Al Mundo Paz"],
-    third: ["Noche de Paz"],
+    third: ["Santo por Siempre"],
 };

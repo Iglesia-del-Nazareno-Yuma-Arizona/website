@@ -61,6 +61,7 @@ export const theme = {
         goldSoft: "#F6F3EB",
         borderOutline: "rgba(199, 198, 202, 0.4)",
         borderGrayish: "#e2e8f0",
+        announcementsDateTimeText: "#475569",
     },
 
     borderRadius: {

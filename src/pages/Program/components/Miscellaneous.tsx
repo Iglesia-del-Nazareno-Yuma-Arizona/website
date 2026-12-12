@@ -21,6 +21,7 @@ type MiscellaneousProps = {
     title?: string;
     subtext?: string;
     items?: Announcement[];
+    buttonText: string;
 };
 
 const Miscellaneous = ({
@@ -31,6 +32,7 @@ const Miscellaneous = ({
     title,
     subtext,
     items,
+    buttonText,
 }: MiscellaneousProps) => (
     <LiturgyItem dot={dot} number={number} category={category}>
         <S.LiturgyTitle>{title}</S.LiturgyTitle>
@@ -64,6 +66,14 @@ const Miscellaneous = ({
                 ))}
             </S.AnnouncementsList>
         )}
+
+        <S.AnnouncementButton to="/announcements">
+            <S.AnnouncementButtonContent>
+                <S.AnnouncementButtonText>
+                    {buttonText}
+                </S.AnnouncementButtonText>
+            </S.AnnouncementButtonContent>
+        </S.AnnouncementButton>
     </LiturgyItem>
 );
 
