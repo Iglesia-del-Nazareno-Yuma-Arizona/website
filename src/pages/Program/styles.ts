@@ -1,7 +1,13 @@
 import styled from "styled-components";
 import { borderRadius, color } from "../../styles/theme";
 import { Link } from "react-router-dom";
-import { divRow, iconMask } from "../../styles/mixins";
+import {
+    button1,
+    button1Content,
+    buttonText,
+    divRow,
+    iconMask,
+} from "../../styles/mixins";
 
 // --- Layout & Container ---
 
@@ -24,34 +30,11 @@ export const MetadataSection = styled.section`
 `;
 
 export const BackBadgeLink = styled(Link)`
-    display: inline-flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0.5rem 0.75rem;
-    border-radius: ${borderRadius("full")};
-    border: 2px solid rgb(70, 70, 74);
-    background-color: ${color("surfaceContainerLow")};
-    margin-bottom: 1.25rem;
-    font-size: 1rem;
-    color: ${color("onSurfaceVariant")};
-    transition: all 1s ease;
-    align-self: flex-start;
-
-    @media (hover: hover) {
-        &:hover {
-            background-color: ${color("surfaceContainerLow")};
-
-            span {
-                transform: translateX(-2px);
-            }
-        }
-    }
+    ${button1};
 `;
 
 export const BackBadgeContent = styled.div`
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
+    ${button1Content};
 `;
 
 export const BackIcon = styled.span<{ $src: string }>`
@@ -63,9 +46,7 @@ export const BackIcon = styled.span<{ $src: string }>`
 `;
 
 export const BackText = styled.span`
-    font-weight: 500;
-    letter-spacing: 0.025rem;
-    color: ${color("onSurface")};
+    ${buttonText};
 `;
 
 export const BackSubText = styled.span`
@@ -509,4 +490,18 @@ export const AnnouncementDetails = styled.p`
     margin: 0;
     font-size: 17px;
     color: ${color("onSurfaceVariant")};
+`;
+
+export const AnnouncementButton = styled(Link)`
+    margin-top: 1rem;
+    color: ${color("onSurfaceVariant")};
+    ${button1};
+`;
+
+export const AnnouncementButtonContent = styled.div`
+    ${button1Content};
+`;
+
+export const AnnouncementButtonText = styled.span`
+    ${buttonText};
 `;

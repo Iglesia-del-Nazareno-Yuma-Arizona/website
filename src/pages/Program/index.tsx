@@ -161,6 +161,7 @@ const Program = () => {
                         title={t("announcements.title")}
                         subtext={t("announcements.subtext")}
                         items={announcements}
+                        buttonText={t("announcements.buttonText")}
                     />
                 </S.TimelineContainer>
             </S.SectionWrapper>

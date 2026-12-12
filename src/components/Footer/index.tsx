@@ -13,16 +13,11 @@ const Footer = () => {
             <S.Divider />
 
             <S.Copyright>
-                Texto bíblico: Reina-Valera 1960 © Sociedades Bíblicas en
-                América Latina, 1960. Derechos renovados 1988, Sociedades
-                Bíblicas Unidas. Utilizado con permiso.
+                NBLA © 2005 The Lockman Foundation. All rights reserved.
             </S.Copyright>
 
             <S.Copyright>
-                Scripture quotations are from The ESV® Bible (The Holy Bible,
-                English Standard Version®), © 2001 by Crossway, a publishing
-                ministry of Good News Publishers. Used by permission. All rights
-                reserved.
+                ESV © 2001 Crossway. All rights reserved.
             </S.Copyright>
         </S.Footer>
     );

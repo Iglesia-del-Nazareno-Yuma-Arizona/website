@@ -14,6 +14,7 @@ export default function AnnouncementCard({ items }: AnnouncementCardProps) {
                         <S.CategoryTag $isFeatured={item.isFeatured}>
                             {item.tag}
                         </S.CategoryTag>
+                        <S.DateTime>{item.dateTime}</S.DateTime>
                     </S.MetaColumn>
 
                     <S.ContentColumn>

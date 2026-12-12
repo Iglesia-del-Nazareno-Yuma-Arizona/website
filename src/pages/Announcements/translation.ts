@@ -20,13 +20,23 @@ export const announcementsTranslations: {
         pageTitle: "Avisos y Actividades",
         items: [
             {
-                id: "womens-ministry",
-                tag: "Ministerio de Damas",
-                dateTime: "Sábado 12 de diciembre",
-                title: "Reunión de mujeres",
+                id: "christmas-dinner",
+                tag: "Cena Navideña",
+                dateTime: "Domingo 13 de Diciembre",
+                title: "Cena Navideña",
                 description:
-                    "El sábado 12 de diciembre tendrán su primera reunión. Consulten con la hermana América para más información.",
+                    "Cena Navideña de pastores Zona Yuma este domingo 13 6:00pm",
             },
+
+            {
+                id: "meeting",
+                tag: "Junta Oficial",
+                dateTime: "Miércoles 16 de Diciembre",
+                title: "Reunión",
+                description:
+                    "Reunión de junta oficial Miércoles del mes en curso a las 6:00pm",
+            },
+
             {
                 id: "christmas",
                 tag: "Navidad",
@@ -42,13 +52,23 @@ export const announcementsTranslations: {
         pageTitle: "Announcements & Activities",
         items: [
             {
-                id: "womens-ministry",
-                tag: "Women's Ministry",
-                dateTime: "Saturday, December 12",
-                title: "Ladies Fellowship Gathering",
+                id: "christmas-dinner",
+                tag: "Christmas Dinner",
+                dateTime: "Sunday, December the 13th",
+                title: "Christmas Dinner",
                 description:
-                    "On Saturday, December 12th, the ladies will hold their first meeting. Please consult América for further information.",
+                    "Christmas Dinner for Pastors in the Yuma Area this Sunday, the 13th, at 6:00 p.m.",
             },
+
+            {
+                id: "meeting",
+                tag: "Official Meeting",
+                dateTime: "Wednesday, December the 16th",
+                title: "Meeting",
+                description:
+                    "Church Board meeting on Wednesday of this month at 6:00 p.m.",
+            },
+
             {
                 id: "christmas",
                 tag: "Christmas",
