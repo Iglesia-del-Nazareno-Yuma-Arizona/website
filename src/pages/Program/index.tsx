@@ -102,12 +102,12 @@ const Program = () => {
                     />
 
                     {/* Testimonials */}
-                    <ProgramItem
+                    {/* <ProgramItem
                         number={next()}
                         category="Comunión / Testimonies"
                         title={t("testimony.title")}
                         text={t("testimony.subtitle")}
-                    />
+                    /> */}
 
                     {/* Pastoral Prayer */}
                     <ProgramItem
