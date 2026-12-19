@@ -1,7 +1,6 @@
 import * as S from "../styles";
 import LiturgyItem from "./LiturgyItem";
-
-export type Verse = { n: number; text: string };
+import { ScriptureBox, type Verse } from "./ScriptureBox";
 
 type BibleReadingProps = {
     number: string;
@@ -22,14 +21,7 @@ const BibleReading = ({
             <S.ScriptureReference>{reference}</S.ScriptureReference>
         </S.CardTitleRow>
 
-        <S.ScriptureBox>
-            {Array.isArray(verses) &&
-                verses.map(({ n, text }) => (
-                    <p key={n}>
-                        <strong>{n}</strong> {text}
-                    </p>
-                ))}
-        </S.ScriptureBox>
+        <ScriptureBox verses={verses} />
     </LiturgyItem>
 );
 

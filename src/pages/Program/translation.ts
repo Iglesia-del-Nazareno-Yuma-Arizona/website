@@ -16,25 +16,7 @@ export const es = {
 
     reading: {
         title: "Lectura Bíblica",
-        reference: "Sal. 118:24; Fil. 4:4; Habacuc 3:17–18; Sal. 9:2",
-        verses: [
-            {
-                n: 24,
-                text: "Este es el día que el Señor ha hecho; Regocijémonos y alegrémonos en él.",
-            },
-            {
-                n: 4,
-                text: "Regocíjense en el Señor siempre. Otra vez lo diré: ¡Regocíjense!",
-            },
-            {
-                n: 17,
-                text: "Aunque la higuera no eche brotes, Ni haya fruto en las viñas; Aunque falte el producto del olivo, Y los campos no produzcan alimento; Aunque falten las ovejas del redil, Y no haya vacas en los establos,",
-            },
-            {
-                n: 18,
-                text: "Con todo yo me alegraré en el Señor, Me regocijaré en el Dios de mi salvación.",
-            },
-        ],
+        reference: "Lucas 1:26–38",
     },
 
     reading2: {
@@ -73,8 +55,7 @@ export const es = {
 
     offering: {
         title: "Presentación de Diezmos y ofrendas",
-        subtitle: "Filipenses 2:5–11",
-        verses: "5 Haya, pues, en ustedes esta actitud que hubo también en Cristo Jesús, 6 el cual, aunque existía en forma de Dios, no consideró el ser igual a Dios como algo a qué aferrarse, 7 sino que se despojó a Sí mismo tomando forma de siervo, haciéndose semejante a los hombres. 8 Y hallándose en forma de hombre, se humilló Él mismo, haciéndose obediente hasta la muerte, y muerte de cruz. 9 Por lo cual Dios también lo exaltó hasta lo sumo, y le confirió el nombre que es sobre todo nombre, 10 para que al nombre de Jesús se doble toda rodilla de los que están en el cielo, y en la tierra, y debajo de la tierra, 11 y toda lengua confiese que Jesucristo es Señor, para gloria de Dios Padre.",
+        subtitle: "Efesios 5:1–2",
         parishioner: "",
     },
 
@@ -84,13 +65,12 @@ export const es = {
             {
                 id: 1,
                 paragraph:
-                    "Aunque Jesús tenía la naturaleza de Dios, no se aferró a sus privilegios, sino que tomó forma de siervo y vino al mundo como hombre. Él, siendo Rey, decidió servir. Siendo Señor, decidió hacerse humilde. Jesús se humilló aún más, haciéndose obediente hasta la muerte, y muerte de cruz. Su sacrificio no fue un accidente ni una derrota. Fue una entrega voluntaria, motivada por amor y obediencia al Padre, para llevar a cabo nuestra redención.",
+                    "La ofrenda es una muestra de amor y nos recuerda lo que Cristo hizo por toda la humanidad. Él ofrendó su vida por amor a nosotros y su ofrenda fue un sacrificio fragante para Dios. ¿Es nuestra ofrenda un sacrificio fragante para nuestro Padre celestial? ¿Estamos dispuestos a dar de forma sacrificial en respuesta al inmenso amor que Dios nos ha mostrado? Examinemos nuestros corazones y ofrendemos en respuesta al gran amor de Dios.",
             },
 
             {
                 id: 2,
-                paragraph:
-                    "Este versículo nos permite comprender algo maravilloso: la entrega de Jesús no solamente fue un acto de sufrimiento, sino también una ofrenda de amor y obediencia que agradó al Padre. Hoy, al contemplar lo que Cristo hizo por nosotros, debemos preguntarnos: ¿Qué estamos ofreciendo nosotros a Dios? No podemos pagar el precio que Cristo pagó, ni añadir nada a su obra redentora. Pero sí podemos responder a su amor entregándole nuestra vida, nuestro corazón, nuestra voluntad y nuestro servicio.",
+                paragraph: "",
             },
         ],
     },
@@ -101,8 +81,7 @@ export const es = {
         tag: "mensaje & doxología",
         title: "Sermón",
         subtitle: "Roberto Rodríguez Albavera, Pastor",
-        titleText: "doxología de bendición • 1 Corintios 16:13–14",
-        text: "«13 Estén alerta, permanezcan firmes en la fe, pórtense varonilmente, sean fuertes. 14 Todas sus cosas sean hechas con amor.»",
+        titleText: "doxología de bendición • 1 Juan 5:10–12",
     },
 
     communion: {
@@ -117,19 +96,9 @@ export const es = {
         buttonText: "Presione para más detalles",
         list: [
             {
-                id: 2,
-                icon: "faith_hands",
-                leadBold: "Promesas de fe",
-                leadText: "",
-                details: "",
-            },
-
-            {
                 id: 3,
-                icon: "food",
-                leadBold: "Pastores:",
-                leadText: "Cena Navideña",
-                details: "",
+                icon: "faith_hands",
+                leadBold: "Promesas de Fe",
             },
 
             {
@@ -137,13 +106,14 @@ export const es = {
                 icon: "christmas",
                 leadBold: "Navidad:",
                 leadText: "Servicio Navideño",
-                details: "",
+                details: "Habrá convivio al terminar el servicio.",
             },
+
             {
                 id: 5,
-                icon: "meeting",
-                leadBold: "Junta Oficial:",
-                leadText: "Reunión",
+                icon: "celebration",
+                leadBold: "Fin de año:",
+                leadText: "Servicio de año nuevo",
                 details: "",
             },
         ],
@@ -173,25 +143,7 @@ export const en = {
 
     reading: {
         title: "Bible Reading",
-        reference: "Ps. 118:24; Phil. 4:4; Habakkuk 3:17–18; Ps. 9:2",
-        verses: [
-            {
-                n: 24,
-                text: "This is the day that the Lord has made; let us rejoice and be glad in it.",
-            },
-            {
-                n: 4,
-                text: "Rejoice in the Lord always; again I will say, rejoice.",
-            },
-            {
-                n: 17,
-                text: "Though the fig tree should not blossom, nor fruit be on the vines, the produce of the olive fail and the fields yield no food, the flock be cut off from the fold and there be no herd in the stalls,",
-            },
-            {
-                n: 18,
-                text: "yet I will rejoice in the Lord; I will take joy in the God of my salvation.",
-            },
-        ],
+        reference: "Luke 1:26–38",
     },
 
     reading2: {
@@ -230,8 +182,7 @@ export const en = {
 
     offering: {
         title: "Tithes and Offerings",
-        subtitle: "Philippians 2:5–11",
-        verses: "5 Have this mind among yourselves, which is yours in Christ Jesus, 6 who, though he was in the form of God, did not count equality with God a thing to be grasped, 7 but emptied himself, by taking the form of a servant, being born in the likeness of men. 8 And being found in human form, he humbled himself by becoming obedient to the point of death, even death on a cross. 9 Therefore God has highly exalted him and bestowed on him the name that is above every name, 10 so that at the name of Jesus every knee should bow, in heaven and on earth and under the earth, 11 and every tongue confess that Jesus Christ is Lord, to the glory of God the Father.",
+        subtitle: "Ephesians 5:1–2",
         parishioner: "",
     },
 
@@ -241,12 +192,11 @@ export const en = {
             {
                 id: 1,
                 paragraph:
-                    "Although Jesus had the nature of God, He did not cling to His privileges, but took the form of a servant and came into the world as a man. He, though a King, chose to serve. Though a Lord, He chose to humble Himself. Jesus humbled Himself even further, becoming obedient to the point of death—even death on a cross. His sacrifice was neither an accident nor a defeat. It was a voluntary act of self-sacrifice, motivated by love and obedience to the Father, to bring about our redemption.",
+                    "An offering is a sign of love and reminds us of what Christ did for all humanity. He gave His life out of love for us, and His offering was a pleasing sacrifice to God. Is our offering a pleasing sacrifice to our heavenly Father? Are we willing to give sacrificially in response to the immense love God has shown us? Let us examine our hearts and give in response to God’s great love.",
             },
             {
                 id: 2,
-                paragraph:
-                    "This verse helps us understand something wonderful: Jesus’ sacrifice was not only an act of suffering but also an offering of love and obedience that pleased the Father. Today, as we contemplate what Christ did for us, we must ask ourselves: What are we offering to God? We cannot pay the price that Christ paid, nor can we add anything to His redemptive work. But we can respond to His love by surrendering our lives, our hearts, our wills, and our service to Him.",
+                paragraph: "",
             },
         ],
     },
@@ -257,8 +207,7 @@ export const en = {
         tag: "message & doxology",
         title: "Sermon",
         subtitle: "Pastor Roberto Rodríguez Albavera",
-        titleText: "doxology of blessing • 1 Corinthians 16:13–14",
-        text: "«13 Be watchful, stand firm in the faith, act like men, be strong. 14 Let all that you do be done in love.»",
+        titleText: "doxology of blessing • 1 John 5:10–12",
     },
     communion: {
         title: "Communion and Pastoral Blessing",
@@ -272,19 +221,9 @@ export const en = {
         buttonText: "Tap here for details",
         list: [
             {
-                id: 2,
+                id: 3,
                 icon: "faith_hands",
                 leadBold: "Promises of Faith",
-                leadText: "",
-                details: "",
-            },
-
-            {
-                id: 3,
-                icon: "food",
-                leadBold: "Pastors:",
-                leadText: "Christmas Dinner",
-                details: "",
             },
 
             {
@@ -294,11 +233,12 @@ export const en = {
                 leadText: "Holiday Service",
                 details: "",
             },
+
             {
                 id: 5,
-                icon: "meeting",
-                leadBold: "Church Board:",
-                leadText: "Meeting",
+                icon: "celebration",
+                leadBold: "New Year:",
+                leadText: "Celebration Service",
                 details: "",
             },
         ],
@@ -313,7 +253,13 @@ export const en = {
 type Songs = { first: string[]; second: string[]; third: string[] };
 
 export const songs: Songs = {
-    first: ["El Dios que Adoramos", "Venid Fieles Todos"],
-    second: ["Al Mundo Paz"],
-    third: ["Santo por Siempre"],
+    first: ["Por Fe", "Suenen Dulces Himnos"],
+    second: ["Al Mundo Paz", "Noche de Paz"],
+    third: ["Cuando Grande es Dios"],
 };
+
+export const passageIds = {
+    reading: "LUK.1.26-LUK.1.38",
+    offering: "EPH.5.1-EPH.5.2",
+    doxology: "1JN.5.10-1JN.5.12",
+} as const;

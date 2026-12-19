@@ -1,5 +1,6 @@
 import LiturgyItem, { type Dot } from "./LiturgyItem";
 import * as S from "../styles";
+import { ScriptureBox, type Verse } from "./ScriptureBox";
 
 type DoxologyProps = {
     dot?: Dot;
@@ -9,7 +10,7 @@ type DoxologyProps = {
     title: string;
     subtitle: string;
     textTitle?: string;
-    text?: string;
+    text?: Verse[];
 };
 
 const Doxology = ({
@@ -34,10 +35,10 @@ const Doxology = ({
             <S.PastorSubText>{subtitle}</S.PastorSubText>
         </S.DoxologyHeadingContainer>
 
-        {textTitle && text && (
+        {textTitle && text && text.length > 0 && (
             <S.DoxologyBox>
                 <S.DoxologyTitle>{textTitle}</S.DoxologyTitle>
-                <blockquote>{text}</blockquote>
+                <ScriptureBox verses={text} />
             </S.DoxologyBox>
         )}
     </LiturgyItem>
