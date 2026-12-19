@@ -22,10 +22,19 @@ export const announcementsTranslations: {
             {
                 id: "christmas",
                 tag: "Navidad",
-                dateTime: "Domingo 20 de Diciembre",
+                dateTime: "Hoy",
                 title: "Servicio Navideño",
                 description:
-                    "Este Domingo 20 tendremos nuestro Servicio Navideño. Será de traje… y de traje a un invitado también",
+                    "Bienvenido al servicio de navidad del día de hoy. Recuerde que debió haber traído un invitado. Habrá un convivio al terminar el servicio.",
+            },
+
+            {
+                id: "new-year",
+                tag: "Año Nuevo",
+                dateTime: "Domingo 27 de Diciembre",
+                title: "Servicio de año nuevo",
+                description:
+                    "El Domingo 27 tendremos nuestro Servicio de Año Nuevo por la mañana.",
             },
         ],
     },
@@ -36,10 +45,19 @@ export const announcementsTranslations: {
             {
                 id: "christmas",
                 tag: "Christmas",
-                dateTime: "Saturday, December 20",
+                dateTime: "Today",
                 title: "Christmas Service",
                 description:
-                    "On Sunday, the 20th of this month, we will hold our Christmas Service. Please bring food and a guest as well.",
+                    "Welcome to today's Christmas service. Please remember that you were supposed to bring a guest. There will be a reception after the service.",
+            },
+
+            {
+                id: "new-year",
+                tag: "New Year",
+                dateTime: "Sunday December 27",
+                title: "New Year Service",
+                description:
+                    "On Sunday the 27th, we will hold our New Year's Service in the morning.",
             },
         ],
     },

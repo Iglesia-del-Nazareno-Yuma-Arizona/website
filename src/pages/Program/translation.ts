@@ -106,6 +106,14 @@ export const es = {
                 icon: "christmas",
                 leadBold: "Navidad:",
                 leadText: "Servicio Navideño",
+                details: "Habrá convivio al terminar el servicio.",
+            },
+
+            {
+                id: 5,
+                icon: "celebration",
+                leadBold: "Fin de año:",
+                leadText: "Servicio de año nuevo",
                 details: "",
             },
         ],
@@ -223,6 +231,14 @@ export const en = {
                 icon: "christmas",
                 leadBold: "Christmas:",
                 leadText: "Holiday Service",
+                details: "",
+            },
+
+            {
+                id: 5,
+                icon: "celebration",
+                leadBold: "New Year:",
+                leadText: "Celebration Service",
                 details: "",
             },
         ],
