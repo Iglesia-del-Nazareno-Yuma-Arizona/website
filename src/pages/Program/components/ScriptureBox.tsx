@@ -1,6 +1,6 @@
 import * as S from "../styles";
-
-export type Verse = { n: number; text: string };
+import type { Verse } from "../../../services/bibleapi";
+export type { Verse };
 
 type ScriptureBoxProps = {
     verses: Verse[];

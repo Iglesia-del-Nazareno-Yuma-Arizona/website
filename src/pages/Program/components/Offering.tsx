@@ -1,6 +1,7 @@
 import LiturgyItem from "./LiturgyItem";
 import * as S from "../styles";
 import { icons } from "../../../assets/icons/index";
+import { ScriptureBox, type Verse } from "./ScriptureBox";
 
 export type Paragraph = { id: number; paragraph: string };
 
@@ -8,7 +9,7 @@ type OfferingProps = {
     number: string;
     title: string;
     reference: string;
-    verses: string;
+    verses: Verse[];
     reflectionTitle: string;
     paragraphs: Paragraph[];
     note?: string;
@@ -30,9 +31,7 @@ const Offering = ({
             <S.ScriptureReference>{reference}</S.ScriptureReference>
         </div>
 
-        <S.ScriptureBox>
-            <p>{verses}</p>
-        </S.ScriptureBox>
+        <ScriptureBox verses={verses} />
 
         <S.ReflectionBox>
             <S.ReflectionTitle>{reflectionTitle}</S.ReflectionTitle>

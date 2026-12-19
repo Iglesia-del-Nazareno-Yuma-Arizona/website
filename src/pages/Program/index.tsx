@@ -1,7 +1,6 @@
 import { formatDate } from "../../utils/date";
 import * as S from "./styles";
 import { useTranslation } from "react-i18next";
-import type { Verse } from "./components/BibleReading";
 import type { Paragraph } from "./components/Offering";
 import BibleReading from "./components/BibleReading";
 import ProgramItem from "./components/ProgramItem";
@@ -11,6 +10,11 @@ import Doxology from "./components/Doxology";
 import { useDocumentTitle } from "../../hooks/useDocumentTitle";
 import Miscellaneous, { type Announcement } from "./components/Miscellaneous";
 import { songs } from "./translation";
+import { useEffect } from "react";
+import { useBibleStore } from "../../store/useBibleStore";
+import type { BibleLang } from "../../services/bibleapi";
+import { isLang } from "../../i18n/types";
+import { passageIds } from "./translation";
 
 // Icons
 import { icons } from "../../assets/icons/index";
@@ -19,21 +23,31 @@ const Program = () => {
     useDocumentTitle("Programa - Orden del Culto");
     const { t, i18n } = useTranslation("program");
 
+    const getArray = <T,>(key: string): T[] => {
+        const result = t(key, { returnObjects: true });
+        return Array.isArray(result) ? (result as T[]) : [];
+    };
+
     /* const has = (key: string) => i18n.exists(key, { ns: "program" }); */
 
     let count = 0;
     const next = () => String(++count).padStart(2, "0");
 
-    const verses = t("reading.verses", { returnObjects: true }) as Verse[];
+    /* Store */
+    const passages = useBibleStore((s) => s.passages);
+    const fetchPassage = useBibleStore((s) => s.fetchPassage);
 
-    /* const verses2 = t("reading2.verses", { returnObjects: true }) as Verse[]; */
-    const paragraphs = t("reflection.paragraphs", {
-        returnObjects: true,
-    }) as Paragraph[];
+    const lang: BibleLang = isLang(i18n.resolvedLanguage)
+        ? i18n.resolvedLanguage
+        : "en";
 
-    const announcements = t("announcements.list", {
-        returnObjects: true,
-    }) as Announcement[];
+    useEffect(() => {
+        fetchPassage(passageIds.reading, lang);
+        fetchPassage(passageIds.offering, lang);
+        fetchPassage(passageIds.doxology, lang);
+    }, [lang, fetchPassage]);
+
+    const getVerses = (id: string) => passages[`${lang}:${id}`] ?? [];
 
     return (
         <S.BulletinContainer className="reveal reveal-up">
@@ -90,7 +104,7 @@ const Program = () => {
                         number={next()}
                         title={t("reading.title")}
                         reference={t("reading.reference")}
-                        verses={verses}
+                        verses={getVerses(passageIds.reading)}
                     />
 
                     {/* Coros de Alabanza */}
@@ -131,9 +145,11 @@ const Program = () => {
                         number={next()}
                         title={t("offering.title")}
                         reference={t("offering.subtitle")}
-                        verses={t("offering.verses")}
+                        verses={getVerses(passageIds.offering)}
                         reflectionTitle={t("reflection.title")}
-                        paragraphs={paragraphs}
+                        paragraphs={getArray<Paragraph>(
+                            "reflection.paragraphs",
+                        )}
                     />
 
                     {/* Song */}
@@ -151,7 +167,7 @@ const Program = () => {
                         title={t("doxology.title")}
                         subtitle={t("doxology.subtitle")}
                         textTitle={t("doxology.titleText")}
-                        text={t("doxology.text")}
+                        text={getVerses(passageIds.doxology)}
                     />
 
                     <Miscellaneous
@@ -160,7 +176,7 @@ const Program = () => {
                         icon="campaign"
                         title={t("announcements.title")}
                         subtext={t("announcements.subtext")}
-                        items={announcements}
+                        items={getArray<Announcement>("announcements.list")}
                         buttonText={t("announcements.buttonText")}
                     />
                 </S.TimelineContainer>

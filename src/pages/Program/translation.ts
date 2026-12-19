@@ -17,7 +17,6 @@ export const es = {
     reading: {
         title: "Lectura Bíblica",
         reference: "Lucas 1:26–38",
-        verses: [],
     },
 
     reading2: {
@@ -57,7 +56,6 @@ export const es = {
     offering: {
         title: "Presentación de Diezmos y ofrendas",
         subtitle: "Efesios 5:1–2",
-        verses: "",
         parishioner: "",
     },
 
@@ -84,7 +82,6 @@ export const es = {
         title: "Sermón",
         subtitle: "Roberto Rodríguez Albavera, Pastor",
         titleText: "doxología de bendición • 1 Juan 5:10–12",
-        text: "«»",
     },
 
     communion: {
@@ -139,7 +136,6 @@ export const en = {
     reading: {
         title: "Bible Reading",
         reference: "Luke 1:26–38",
-        verses: [],
     },
 
     reading2: {
@@ -179,7 +175,6 @@ export const en = {
     offering: {
         title: "Tithes and Offerings",
         subtitle: "Ephesians 5:1–2",
-        verses: "",
         parishioner: "",
     },
 
@@ -205,7 +200,6 @@ export const en = {
         title: "Sermon",
         subtitle: "Pastor Roberto Rodríguez Albavera",
         titleText: "doxology of blessing • 1 John 5:10–12",
-        text: "«»",
     },
     communion: {
         title: "Communion and Pastoral Blessing",
@@ -247,3 +241,9 @@ export const songs: Songs = {
     second: ["Al Mundo Paz", "Noche de Paz"],
     third: ["Cuando Grande es Dios"],
 };
+
+export const passageIds = {
+    reading: "LUK.1.26-LUK.1.38",
+    offering: "EPH.5.1-EPH.5.2",
+    doxology: "1JN.5.10-1JN.5.12",
+} as const;
