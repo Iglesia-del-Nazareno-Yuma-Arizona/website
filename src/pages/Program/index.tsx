@@ -12,7 +12,7 @@ import Miscellaneous, { type Announcement } from "./components/Miscellaneous";
 import { songs } from "./translation";
 import { useEffect } from "react";
 import { useBibleStore } from "../../store/useBibleStore";
-import type { BibleLang } from "../../services/bibleapi";
+import type { BibleLang } from "../../services/bibleApi";
 import { isLang } from "../../i18n/types";
 import { passageIds } from "./translation";
 

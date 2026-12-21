@@ -1,5 +1,5 @@
 import * as S from "../styles";
-import type { Verse } from "../../../services/bibleapi";
+import type { Verse } from "../../../services/bibleApi";
 export type { Verse };
 
 type ScriptureBoxProps = {

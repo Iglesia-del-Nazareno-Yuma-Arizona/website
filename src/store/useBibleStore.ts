@@ -4,7 +4,7 @@ import {
     fetchPassageFromApi,
     type BibleLang,
     type Verse,
-} from "../services/bibleapi";
+} from "../services/bibleApi";
 
 interface BibleState {
     // Keyed by `${lang}:${passageId}` so ES/EN toggles use cached results
