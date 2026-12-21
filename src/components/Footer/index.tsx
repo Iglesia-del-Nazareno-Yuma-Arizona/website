@@ -17,7 +17,8 @@ const Footer = () => {
             </S.Copyright>
 
             <S.Copyright>
-                ESV © 2001 Crossway. All rights reserved.
+                NASB © 1960, 1971, 1977, 1995 The Lockman Foundation. All
+                rights reserved.
             </S.Copyright>
         </S.Footer>
     );
