@@ -30,11 +30,13 @@ const Program = () => {
 
     /* const has = (key: string) => i18n.exists(key, { ns: "program" }); */
 
+    /* Number for program items */
     let count = 0;
     const next = () => String(++count).padStart(2, "0");
 
     /* Store */
     const passages = useBibleStore((s) => s.passages);
+    const loadingKeys = useBibleStore((s) => s.loadingKeys);
     const fetchPassage = useBibleStore((s) => s.fetchPassage);
 
     const lang: BibleLang = isLang(i18n.resolvedLanguage)
@@ -48,6 +50,8 @@ const Program = () => {
     }, [lang, fetchPassage]);
 
     const getVerses = (id: string) => passages[`${lang}:${id}`] ?? [];
+    const isLoadingPassage = (id: string) =>
+        Boolean(loadingKeys[`${lang}:${id}`]);
 
     return (
         <S.BulletinContainer className="reveal reveal-up">
@@ -105,6 +109,7 @@ const Program = () => {
                         title={t("reading.title")}
                         reference={t("reading.reference")}
                         verses={getVerses(passageIds.reading)}
+                        isLoading={isLoadingPassage(passageIds.reading)}
                     />
 
                     {/* Coros de Alabanza */}
@@ -150,6 +155,7 @@ const Program = () => {
                         paragraphs={getArray<Paragraph>(
                             "reflection.paragraphs",
                         )}
+                        isLoading={isLoadingPassage(passageIds.offering)}
                     />
 
                     {/* Song */}
@@ -168,6 +174,7 @@ const Program = () => {
                         subtitle={t("doxology.subtitle")}
                         textTitle={t("doxology.titleText")}
                         text={getVerses(passageIds.doxology)}
+                        isLoading={isLoadingPassage(passageIds.doxology)}
                     />
 
                     <Miscellaneous

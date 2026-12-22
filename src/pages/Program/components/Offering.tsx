@@ -13,6 +13,7 @@ type OfferingProps = {
     reflectionTitle: string;
     paragraphs: Paragraph[];
     note?: string;
+    isLoading?: boolean;
 };
 
 const Offering = ({
@@ -23,6 +24,7 @@ const Offering = ({
     reflectionTitle,
     paragraphs,
     note,
+    isLoading = false,
 }: OfferingProps) => (
     <LiturgyItem number={number} category="Generosidad / Offering">
         <div>
@@ -31,7 +33,7 @@ const Offering = ({
             <S.ScriptureReference>{reference}</S.ScriptureReference>
         </div>
 
-        <ScriptureBox verses={verses} />
+        <ScriptureBox verses={verses} isLoading={isLoading} skeletonRows={4} />
 
         <S.ReflectionBox>
             <S.ReflectionTitle>{reflectionTitle}</S.ReflectionTitle>
