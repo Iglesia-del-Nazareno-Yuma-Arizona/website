@@ -16,7 +16,7 @@ export const es = {
 
     reading: {
         title: "Lectura Bíblica",
-        reference: "Lucas 1:26–38",
+        reference: "Salmos 90:1–12",
     },
 
     reading2: {
@@ -55,7 +55,7 @@ export const es = {
 
     offering: {
         title: "Presentación de Diezmos y ofrendas",
-        subtitle: "Efesios 5:1–2",
+        subtitle: "Salmo 96:7–8",
         parishioner: "",
     },
 
@@ -65,12 +65,13 @@ export const es = {
             {
                 id: 1,
                 paragraph:
-                    "La ofrenda es una muestra de amor y nos recuerda lo que Cristo hizo por toda la humanidad. Él ofrendó su vida por amor a nosotros y su ofrenda fue un sacrificio fragante para Dios. ¿Es nuestra ofrenda un sacrificio fragante para nuestro Padre celestial? ¿Estamos dispuestos a dar de forma sacrificial en respuesta al inmenso amor que Dios nos ha mostrado? Examinemos nuestros corazones y ofrendemos en respuesta al gran amor de Dios.",
+                    "Nuestro Dios es el Dios de gloria, el Dios de poder. En realidad, él no necesita nada de lo que traemos, pero al nosotros ofrendar reconocemos su grandeza y nuestra dependencia constante de él. Traemos de lo que él nos ha dado, y lo traemos con reverencia, recordando su grandeza y la provisión fiel que hemos recibido de él.",
             },
 
             {
                 id: 2,
-                paragraph: "",
+                paragraph:
+                    "A través de nuestras ofrendas adoramos y glorificamos a Dios. Dios merece toda nuestra alabanza y gratitud, algo que podemos expresarle con nuestras palabras, nuestras canciones, nuestras actitudes, y también con nuestras ofrendas. Ofrendemos hoy a Dios como un acto de adoración y alabanza y hagámoslo de todo corazón.",
             },
         ],
     },
@@ -81,7 +82,7 @@ export const es = {
         tag: "mensaje & doxología",
         title: "Sermón",
         subtitle: "Roberto Rodríguez Albavera, Pastor",
-        titleText: "doxología de bendición • 1 Juan 5:10–12",
+        titleText: "doxología de bendición • Judas 24–25",
     },
 
     communion: {
@@ -103,18 +104,27 @@ export const es = {
 
             {
                 id: 4,
-                icon: "christmas",
-                leadBold: "Navidad:",
-                leadText: "Servicio Navideño",
-                details: "Habrá convivio al terminar el servicio.",
+                icon: "groups_women",
+                leadBold: "Damas:",
+                leadText: "Reunión",
+                details: "Sábado 30 de enero de 2027.",
             },
 
             {
                 id: 5,
+                icon: "school",
+                leadBold: "Clases:",
+                leadText: "Hermano Pérez",
+                details: "Disciplinas espirituales y plan de lectura bíblica.",
+            },
+
+            {
+                id: 6,
                 icon: "celebration",
-                leadBold: "Fin de año:",
-                leadText: "Servicio de año nuevo",
-                details: "",
+                leadBold: "Feliz año!",
+                leadText: "Sus pastores",
+                details:
+                    "Les desean  un Feliz Año 2027 lleno de la presencia de nuestro Dios.",
             },
         ],
     },
@@ -143,7 +153,7 @@ export const en = {
 
     reading: {
         title: "Bible Reading",
-        reference: "Luke 1:26–38",
+        reference: "Psalm 90:1–12",
     },
 
     reading2: {
@@ -182,7 +192,7 @@ export const en = {
 
     offering: {
         title: "Tithes and Offerings",
-        subtitle: "Ephesians 5:1–2",
+        subtitle: "Psalm 96:7–8",
         parishioner: "",
     },
 
@@ -192,11 +202,12 @@ export const en = {
             {
                 id: 1,
                 paragraph:
-                    "An offering is a sign of love and reminds us of what Christ did for all humanity. He gave His life out of love for us, and His offering was a pleasing sacrifice to God. Is our offering a pleasing sacrifice to our heavenly Father? Are we willing to give sacrificially in response to the immense love God has shown us? Let us examine our hearts and give in response to God’s great love.",
+                    "Our God is the God of glory, the God of power. In reality, He does not need anything we bring, but when we offer our gifts, we acknowledge His greatness and our constant dependence on Him. We bring what He has given us, and we bring it with reverence, remembering His greatness and the faithful provision we have received from Him.",
             },
             {
                 id: 2,
-                paragraph: "",
+                paragraph:
+                    "Through our offerings, we worship and glorify God. God deserves all our praise and gratitude, which we can express to Him through our words, our songs, our attitudes, and also through our offerings. Let us offer to God today as an act of worship and praise, and let us do so with all our hearts.",
             },
         ],
     },
@@ -207,7 +218,7 @@ export const en = {
         tag: "message & doxology",
         title: "Sermon",
         subtitle: "Pastor Roberto Rodríguez Albavera",
-        titleText: "doxology of blessing • 1 John 5:10–12",
+        titleText: "doxology of blessing • Jude 24–25",
     },
     communion: {
         title: "Communion and Pastoral Blessing",
@@ -228,18 +239,27 @@ export const en = {
 
             {
                 id: 4,
-                icon: "christmas",
-                leadBold: "Christmas:",
-                leadText: "Holiday Service",
-                details: "",
+                icon: "groups_women",
+                leadBold: "Ladies:",
+                leadText: "Get-together",
+                details: "Saturday January 30th 2027.",
             },
 
             {
                 id: 5,
+                icon: "school",
+                leadBold: "Lectures:",
+                leadText: "Brother Pérez",
+                details: "Spiritual Disciplines and  Bible Reading Plan.",
+            },
+
+            {
+                id: 6,
                 icon: "celebration",
-                leadBold: "New Year:",
-                leadText: "Celebration Service",
-                details: "",
+                leadBold: "Happy New Year!",
+                leadText: "Your pastors",
+                details:
+                    "Wish you a Happy New Year 2027, filled with the presence of our God.",
             },
         ],
     },
@@ -253,13 +273,13 @@ export const en = {
 type Songs = { first: string[]; second: string[]; third: string[] };
 
 export const songs: Songs = {
-    first: ["Por Fe", "Suenen Dulces Himnos"],
-    second: ["Al Mundo Paz", "Noche de Paz"],
-    third: ["Cuando Grande es Dios"],
+    first: ["Nuestro Dios", "Canción de la Trinidad"],
+    second: ["Dios Muestra Su Amor"],
+    third: ["Dios Ha Sido Bueno"],
 };
 
 export const passageIds = {
-    reading: "LUK.1.26-LUK.1.38",
-    offering: "EPH.5.1-EPH.5.2",
-    doxology: "1JN.5.10-1JN.5.12",
+    reading: "PSA.90.1-PSA.90.12",
+    offering: "PSA.96.7-PSA.96.8",
+    doxology: "JUD.1.24-JUD.1.25",
 } as const;
