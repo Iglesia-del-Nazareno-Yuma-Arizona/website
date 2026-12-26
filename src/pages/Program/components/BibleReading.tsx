@@ -7,6 +7,7 @@ type BibleReadingProps = {
     title: string;
     reference: string;
     verses: Verse[];
+    isLoading?: boolean;
 };
 
 const BibleReading = ({
@@ -14,6 +15,7 @@ const BibleReading = ({
     title,
     reference,
     verses,
+    isLoading = false,
 }: BibleReadingProps) => (
     <LiturgyItem number={number} category="Palabra / Scripture">
         <S.CardTitleRow>
@@ -21,7 +23,7 @@ const BibleReading = ({
             <S.ScriptureReference>{reference}</S.ScriptureReference>
         </S.CardTitleRow>
 
-        <ScriptureBox verses={verses} />
+        <ScriptureBox verses={verses} isLoading={isLoading} />
     </LiturgyItem>
 );
 

@@ -17,6 +17,7 @@ import person from "../../assets/icons/person.svg";
 import person_celebrating from "../../assets/icons/person_celebrating.svg";
 import plus_icon from "../../assets/icons/plus_icon.svg";
 import program_icon from "../../assets/icons/program_icon.svg";
+import school from "../../assets/icons/school.svg";
 import translate_icon from "../../assets/icons/translate_icon.svg";
 import vision from "../../assets/icons/vision.svg";
 import meeting from "../../assets/icons/meeting.svg";
@@ -42,6 +43,7 @@ export const icons = {
     person_celebrating,
     plus_icon,
     program_icon,
+    school,
     translate_icon,
     vision,
     meeting,

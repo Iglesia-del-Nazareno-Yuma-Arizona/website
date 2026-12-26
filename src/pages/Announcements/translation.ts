@@ -20,21 +20,21 @@ export const announcementsTranslations: {
         pageTitle: "Avisos y Actividades",
         items: [
             {
-                id: "christmas",
-                tag: "Navidad",
-                dateTime: "Hoy",
-                title: "Servicio Navideño",
+                id: "ladies",
+                tag: "Ladies",
+                dateTime: "Sábado 30 enero",
+                title: "Reunión",
                 description:
-                    "Bienvenido al servicio de navidad del día de hoy. Recuerde que debió haber traído un invitado. Habrá un convivio al terminar el servicio.",
+                    "Reunión de Damas (será hasta el próximo año) sábado 30 de enero.",
             },
 
             {
-                id: "new-year",
-                tag: "Año Nuevo",
-                dateTime: "Domingo 27 de Diciembre",
-                title: "Servicio de año nuevo",
+                id: "lectures",
+                tag: "Clases",
+                dateTime: "",
+                title: "Escuela Dominical",
                 description:
-                    "El Domingo 27 tendremos nuestro Servicio de Año Nuevo por la mañana.",
+                    "Recuerden que pronto estaremos tomando clases con nuestro hermano Perez de disciplinas espirituales y también estaremos iniciando con nuestro plan de lectura  Bíblica para el año.",
             },
         ],
     },
@@ -43,21 +43,21 @@ export const announcementsTranslations: {
         pageTitle: "Announcements & Activities",
         items: [
             {
-                id: "christmas",
-                tag: "Christmas",
-                dateTime: "Today",
-                title: "Christmas Service",
+                id: "ladies",
+                tag: "Ladies",
+                dateTime: "Saturday January 30th",
+                title: "Meeting",
                 description:
-                    "Welcome to today's Christmas service. Please remember that you were supposed to bring a guest. There will be a reception after the service.",
+                    "Ladies' Meeting (postponed until next year) Saturday, January 30.",
             },
 
             {
-                id: "new-year",
-                tag: "New Year",
-                dateTime: "Sunday December 27",
-                title: "New Year Service",
+                id: "lectures",
+                tag: "classes",
+                dateTime: "",
+                title: "Sunday School",
                 description:
-                    "On Sunday the 27th, we will hold our New Year's Service in the morning.",
+                    "Remember that we'll soon be taking classes with our brother Perez on spiritual disciplines, and we'll also be starting our Bible reading plan for the year.",
             },
         ],
     },

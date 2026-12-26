@@ -11,6 +11,7 @@ type DoxologyProps = {
     subtitle: string;
     textTitle?: string;
     text?: Verse[];
+    isLoading?: boolean;
 };
 
 const Doxology = ({
@@ -22,6 +23,7 @@ const Doxology = ({
     subtitle,
     textTitle,
     text,
+    isLoading = false,
 }: DoxologyProps) => (
     <LiturgyItem
         dot={dot}
@@ -38,7 +40,11 @@ const Doxology = ({
         {textTitle && text && text.length > 0 && (
             <S.DoxologyBox>
                 <S.DoxologyTitle>{textTitle}</S.DoxologyTitle>
-                <ScriptureBox verses={text} />
+                <ScriptureBox
+                    verses={text}
+                    isLoading={isLoading}
+                    skeletonRows={3}
+                />
             </S.DoxologyBox>
         )}
     </LiturgyItem>
